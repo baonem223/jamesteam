@@ -1,199 +1,1066 @@
-<div class="team-grid">
+<!DOCTYPE html>
+<html lang="en">
 
-    <!-- BAO NGUYEN -->
+<head>
+    <meta charset="UTF-8">
 
-    <article class="team-card">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-        <div class="team-photo-container">
+    <title>Digital Marketing Semester Project</title>
 
-            <img
-                src="images/team/bao.png"
-                alt="Professional headshot of Bao Nguyen"
-                class="team-photo"
-            >
+
+    <style>
+
+        /* ================================
+           RESET
+        ================================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f3ee;
+            color: #282d29;
+            line-height: 1.6;
+        }
+
+
+        /* ================================
+           HEADER
+        ================================= */
+
+        header {
+            background-color: white;
+            border-bottom: 1px solid #d5d9d2;
+        }
+
+        .header-container {
+            width: 90%;
+            max-width: 1300px;
+            min-height: 80px;
+
+            margin: auto;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            gap: 30px;
+        }
+
+        .logo {
+            color: #26352e;
+
+            font-size: 1.25rem;
+            font-weight: bold;
+
+            text-decoration: none;
+        }
+
+
+        /* ================================
+           NAVIGATION
+        ================================= */
+
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+
+            gap: 5px;
+
+            list-style: none;
+        }
+
+        nav a {
+            display: block;
+
+            padding: 9px 11px;
+
+            color: #3e4942;
+
+            font-size: 0.8rem;
+            font-weight: bold;
+
+            text-decoration: none;
+
+            border-radius: 4px;
+        }
+
+        nav a:hover {
+            background-color: #657363;
+            color: white;
+        }
+
+
+        /* ================================
+           HERO
+        ================================= */
+
+        .hero {
+            min-height: 480px;
+
+            display: flex;
+            align-items: center;
+
+            background-color: #26352e;
+
+            color: white;
+        }
+
+        .hero-content {
+            width: 90%;
+            max-width: 1150px;
+
+            margin: auto;
+        }
+
+        .label {
+            margin-bottom: 10px;
+
+            color: #b9c5b6;
+
+            font-size: 0.75rem;
+            font-weight: bold;
+
+            letter-spacing: 2px;
+        }
+
+        .hero h1 {
+            max-width: 850px;
+
+            margin-bottom: 20px;
+
+            font-size: clamp(3rem, 7vw, 5rem);
+
+            line-height: 1;
+        }
+
+        .hero p {
+            max-width: 650px;
+
+            color: #e1e6df;
+
+            font-size: 1.1rem;
+        }
+
+        .hero-button {
+            display: inline-block;
+
+            margin-top: 28px;
+
+            padding: 12px 24px;
+
+            background-color: white;
+
+            color: #26352e;
+
+            font-weight: bold;
+
+            text-decoration: none;
+
+            border-radius: 4px;
+        }
+
+
+        /* ================================
+           GENERAL SECTION
+        ================================= */
+
+        section {
+            padding: 80px 5%;
+        }
+
+        .section-heading {
+            max-width: 750px;
+
+            margin: 0 auto 45px;
+
+            text-align: center;
+        }
+
+        .section-heading h2 {
+            margin-bottom: 12px;
+
+            color: #26352e;
+
+            font-size: 2.5rem;
+        }
+
+        .section-heading p {
+            color: #5e6761;
+        }
+
+
+        /* ================================
+           TEAM SECTION
+        ================================= */
+
+        .team-section {
+            background-color: white;
+        }
+
+        .team-grid {
+            width: 100%;
+            max-width: 1200px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 30px;
+        }
+
+        .team-card {
+            background-color: #f4f3ee;
+
+            border: 1px solid #d4d9d1;
+
+            border-radius: 8px;
+
+            overflow: hidden;
+
+            transition: 0.2s ease;
+        }
+
+        .team-card:hover {
+            transform: translateY(-5px);
+
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+        }
+
+
+        /* ================================
+           TEAM IMAGES
+        ================================= */
+
+        .team-photo-container {
+            width: 100%;
+            height: 320px;
+
+            overflow: hidden;
+
+            background-color: #dce2d8;
+        }
+
+        .team-photo {
+            width: 100%;
+            height: 100%;
+
+            display: block;
+
+            object-fit: cover;
+            object-position: center;
+        }
+
+
+        /* ================================
+           TEAM TEXT
+        ================================= */
+
+        .team-info {
+            padding: 25px;
+        }
+
+        .team-info h3 {
+            margin-bottom: 5px;
+
+            color: #26352e;
+
+            font-size: 1.4rem;
+        }
+
+        .team-role {
+            margin-bottom: 15px;
+
+            color: #687765;
+
+            font-weight: bold;
+
+            font-size: 0.9rem;
+        }
+
+        .team-description {
+            color: #4e5751;
+
+            font-size: 0.95rem;
+        }
+
+
+        /* ================================
+           EXECUTIVE SUMMARY
+        ================================= */
+
+        .executive-section {
+            background-color: #dde2d8;
+        }
+
+        .executive-container {
+            max-width: 1100px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns: 0.7fr 1.5fr;
+
+            gap: 70px;
+        }
+
+        .executive-title h2 {
+            color: #26352e;
+
+            font-size: 2.5rem;
+        }
+
+        .executive-text p {
+            margin-bottom: 18px;
+        }
+
+
+        /* ================================
+           PROJECTS
+        ================================= */
+
+        .projects {
+            background-color: #f4f3ee;
+        }
+
+        .project-grid {
+            max-width: 1150px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns: repeat(2, 1fr);
+
+            gap: 25px;
+        }
+
+        .project-card {
+            min-height: 190px;
+
+            padding: 30px;
+
+            background-color: white;
+
+            border: 1px solid #d4d8d1;
+
+            border-radius: 7px;
+
+            color: #26352e;
+
+            text-decoration: none;
+        }
+
+        .project-card:hover {
+            border-color: #657363;
+
+            transform: translateY(-4px);
+        }
+
+        .project-number {
+            display: block;
+
+            margin-bottom: 25px;
+
+            color: #899486;
+
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        .project-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .project-card p {
+            color: #59615c;
+        }
+
+
+        /* ================================
+           FOOTER
+        ================================= */
+
+        footer {
+            padding: 30px;
+
+            background-color: #26352e;
+
+            color: white;
+
+            text-align: center;
+        }
+
+
+        /* ================================
+           TABLET
+        ================================= */
+
+        @media screen and (max-width: 900px) {
+
+            .header-container {
+                flex-direction: column;
+
+                padding: 20px 0;
+            }
+
+            nav ul {
+                justify-content: center;
+            }
+
+            .team-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .executive-container {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+
+        /* ================================
+           MOBILE
+        ================================= */
+
+        @media screen and (max-width: 650px) {
+
+            nav ul {
+                flex-direction: column;
+
+                text-align: center;
+            }
+
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                min-height: 400px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+
+<body>
+
+
+<!-- =================================
+     HEADER
+================================= -->
+
+<header>
+
+    <div class="header-container">
+
+        <a class="logo" href="index.html">
+            Digital Marketing Project
+        </a>
+
+
+        <nav>
+
+            <ul>
+
+                <li>
+                    <a href="index.html">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="technical-audit.html">
+                        Technical Audit
+                    </a>
+                </li>
+
+                <li>
+                    <a href="ux-audit.html">
+                        UI/UX Audit
+                    </a>
+                </li>
+
+                <li>
+                    <a href="seo-audit.html">
+                        SEO Audit
+                    </a>
+                </li>
+
+                <li>
+                    <a href="display-ads.html">
+                        Display Ads
+                    </a>
+                </li>
+
+                <li>
+                    <a href="landing.html">
+                        Landing Page
+                    </a>
+                </li>
+
+                <li>
+                    <a href="email.html">
+                        Email Marketing
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+
+<!-- =================================
+     HERO
+================================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <p class="label">
+            SEMESTER PROJECT
+        </p>
+
+        <h1>
+            Digital Marketing Strategy
+        </h1>
+
+        <p>
+            A semester-long project focused on website
+            performance, user experience, digital advertising,
+            landing page development, and email marketing.
+        </p>
+
+        <a href="#team" class="hero-button">
+            Meet Our Team
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================
+     TEAM
+================================= -->
+
+<section
+    id="team"
+    class="team-section"
+>
+
+    <div class="section-heading">
+
+        <p class="label">
+            WHO WE ARE
+        </p>
+
+        <h2>
+            Meet the Team
+        </h2>
+
+        <p>
+            Our team worked together throughout the semester
+            to research, analyze, and develop a complete
+            digital marketing strategy.
+        </p>
+
+    </div>
+
+
+
+    <div class="team-grid">
+
+
+        <!-- BAO -->
+
+        <article class="team-card">
+
+            <div class="team-photo-container">
+
+                <img
+                    src="bao.png"
+                    alt="Bao Nguyen"
+                    class="team-photo"
+                >
+
+            </div>
+
+            <div class="team-info">
+
+                <h3>
+                    Bao Nguyen
+                </h3>
+
+                <p class="team-role">
+                    Marketing & Strategy
+                </p>
+
+                <p class="team-description">
+                    Contributed to marketing strategy,
+                    campaign development, analysis, and
+                    the final presentation of the group's work.
+                </p>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- COOPER -->
+
+        <article class="team-card">
+
+            <div class="team-photo-container">
+
+                <img
+                    src="cooper.jpeg"
+                    alt="Cooper Spurgeon"
+                    class="team-photo"
+                >
+
+            </div>
+
+            <div class="team-info">
+
+                <h3>
+                    Cooper Spurgeon
+                </h3>
+
+                <p class="team-role">
+                    Team Member
+                </p>
+
+                <p class="team-description">
+                    Contributed to research, analysis,
+                    campaign development, and recommendations
+                    throughout the semester.
+                </p>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- JAIME -->
+
+        <article class="team-card">
+
+            <div class="team-photo-container">
+
+                <img
+                    src="jaime.jpeg"
+                    alt="Jaime Grossoehme"
+                    class="team-photo"
+                >
+
+            </div>
+
+            <div class="team-info">
+
+                <h3>
+                    Jaime Grossoehme
+                </h3>
+
+                <p class="team-role">
+                    Team Member
+                </p>
+
+                <p class="team-description">
+                    Contributed to website evaluation,
+                    digital marketing research, and project
+                    recommendations.
+                </p>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- JAMES -->
+
+        <article class="team-card">
+
+            <div class="team-photo-container">
+
+                <img
+                    src="james.jpeg"
+                    alt="James Phong"
+                    class="team-photo"
+                >
+
+            </div>
+
+            <div class="team-info">
+
+                <h3>
+                    James Phong
+                </h3>
+
+                <p class="team-role">
+                    Team Member
+                </p>
+
+                <p class="team-description">
+                    Contributed to project research,
+                    campaign planning, analysis, and marketing
+                    content.
+                </p>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- BRAD -->
+
+        <article class="team-card">
+
+            <div class="team-photo-container">
+
+                <img
+                    src="brad.jpeg"
+                    alt="Brad Hagan"
+                    class="team-photo"
+                >
+
+            </div>
+
+            <div class="team-info">
+
+                <h3>
+                    Brad Hagan
+                </h3>
+
+                <p class="team-role">
+                    Team Member
+                </p>
+
+                <p class="team-description">
+                    Contributed to campaign strategy,
+                    project analysis, website recommendations,
+                    and group collaboration.
+                </p>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- SYDNEY -->
+
+        <article class="team-card">
+
+            <div class="team-photo-container">
+
+                <img
+                    src="sydney.jpeg"
+                    alt="Sydney Schulz"
+                    class="team-photo"
+                >
+
+            </div>
+
+            <div class="team-info">
+
+                <h3>
+                    Sydney Schulz
+                </h3>
+
+                <p class="team-role">
+                    Team Member
+                </p>
+
+                <p class="team-description">
+                    Contributed to digital campaign development,
+                    research, creative strategy, and final
+                    recommendations.
+                </p>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================
+     EXECUTIVE SUMMARY
+================================= -->
+
+<section class="executive-section">
+
+    <div class="executive-container">
+
+        <div class="executive-title">
+
+            <p class="label">
+                PROJECT OVERVIEW
+            </p>
+
+            <h2>
+                Executive Summary
+            </h2>
 
         </div>
 
-        <div class="team-info">
 
-            <h3>Bao Nguyen</h3>
+        <div class="executive-text">
 
-            <p class="team-role">
-                Marketing & Strategy
+            <p>
+                Throughout the semester, our team developed a
+                digital marketing strategy focused on improving
+                the client's online presence and creating a
+                stronger connection with its target audience.
+                Our work included website analysis, user
+                experience, search engine optimization,
+                display advertising, landing page development,
+                and email marketing.
             </p>
 
-            <p class="team-description">
-                Contributed to marketing strategy, campaign development,
-                analysis, and the final presentation of the group's work.
+            <p>
+                We began by reviewing the client's website.
+                Our team evaluated technical performance,
+                user interface and user experience, and search
+                engine optimization. This process helped us
+                identify areas where the website could become
+                easier to use, more visible in search results,
+                and more effective at guiding visitors toward
+                important actions.
             </p>
 
-        </div>
-
-    </article>
-
-
-
-    <!-- COOPER SPURGEON -->
-
-    <article class="team-card">
-
-        <div class="team-photo-container">
-
-            <img
-                src="images/team/cooper.jpeg"
-                alt="Professional headshot of Cooper Spurgeon"
-                class="team-photo"
-            >
-
-        </div>
-
-        <div class="team-info">
-
-            <h3>Cooper Spurgeon</h3>
-
-            <p class="team-role">
-                Team Member
+            <p>
+                We then focused on attracting new customers.
+                Our team developed display advertisements
+                using a defined target audience, campaign
+                message, and call to action. We also created
+                a landing page that provides a consistent
+                experience between the advertisement and
+                the website.
             </p>
 
-            <p class="team-description">
-                Contributed to research, analysis, campaign development,
-                and recommendations throughout the semester project.
-            </p>
-
-        </div>
-
-    </article>
-
-
-
-    <!-- JAIME GROSSOEHME -->
-
-    <article class="team-card">
-
-        <div class="team-photo-container">
-
-            <img
-                src="images/team/jaime.jpeg"
-                alt="Professional headshot of Jaime Grossoehme"
-                class="team-photo"
-            >
-
-        </div>
-
-        <div class="team-info">
-
-            <h3>Jaime Grossoehme</h3>
-
-            <p class="team-role">
-                Team Member
-            </p>
-
-            <p class="team-description">
-                Contributed to website evaluation, digital marketing
-                research, and the development of project recommendations.
+            <p>
+                Finally, we developed an email marketing
+                campaign designed to continue communication
+                with customers and encourage future engagement.
+                Overall, our recommendations focus on creating
+                a more consistent digital experience and
+                stronger customer relationships.
             </p>
 
         </div>
 
-    </article>
+    </div>
+
+</section>
 
 
 
-    <!-- JAMES PHONG -->
+<!-- =================================
+     PROJECTS
+================================= -->
 
-    <article class="team-card">
+<section class="projects">
 
-        <div class="team-photo-container">
+    <div class="section-heading">
 
-            <img
-                src="images/team/james.jpg"
-                alt="Professional headshot of James Phong"
-                class="team-photo"
-            >
+        <p class="label">
+            OUR WORK
+        </p>
 
-        </div>
+        <h2>
+            Explore the Project
+        </h2>
 
-        <div class="team-info">
+        <p>
+            View each part of our semester-long
+            digital marketing project.
+        </p>
 
-            <h3>James Phong</h3>
+    </div>
 
-            <p class="team-role">
-                Team Member
+
+
+    <div class="project-grid">
+
+
+        <a
+            href="technical-audit.html"
+            class="project-card"
+        >
+
+            <span class="project-number">
+                01
+            </span>
+
+            <h3>
+                Technical Audit
+            </h3>
+
+            <p>
+                Website performance and technical analysis.
             </p>
 
-            <p class="team-description">
-                Contributed to project research, campaign planning,
-                analysis, and the development of marketing content.
+        </a>
+
+
+
+        <a
+            href="ux-audit.html"
+            class="project-card"
+        >
+
+            <span class="project-number">
+                02
+            </span>
+
+            <h3>
+                UI/UX Audit
+            </h3>
+
+            <p>
+                Navigation, usability, and visual experience.
             </p>
 
-        </div>
-
-    </article>
+        </a>
 
 
 
-    <!-- BRAD HAGAN -->
+        <a
+            href="seo-audit.html"
+            class="project-card"
+        >
 
-    <article class="team-card">
+            <span class="project-number">
+                03
+            </span>
 
-        <div class="team-photo-container">
+            <h3>
+                SEO Audit
+            </h3>
 
-            <img
-                src="images/team/brad.jpg"
-                alt="Professional headshot of Brad Hagan"
-                class="team-photo"
-            >
-
-        </div>
-
-        <div class="team-info">
-
-            <h3>Brad Hagan</h3>
-
-            <p class="team-role">
-                Team Member
+            <p>
+                Search visibility and SEO recommendations.
             </p>
 
-            <p class="team-description">
-                Contributed to campaign strategy, project analysis,
-                website recommendations, and group collaboration.
+        </a>
+
+
+
+        <a
+            href="display-ads.html"
+            class="project-card"
+        >
+
+            <span class="project-number">
+                04
+            </span>
+
+            <h3>
+                Display Ads
+            </h3>
+
+            <p>
+                Advertising creative and campaign strategy.
             </p>
 
-        </div>
-
-    </article>
+        </a>
 
 
 
-    <!-- SYDNEY SCHULZ -->
+        <a
+            href="landing.html"
+            class="project-card"
+        >
 
-    <article class="team-card">
+            <span class="project-number">
+                05
+            </span>
 
-        <div class="team-photo-container">
+            <h3>
+                Landing Page
+            </h3>
 
-            <img
-                src="images/team/sydney.jpg"
-                alt="Professional headshot of Sydney Schulz"
-                class="team-photo"
-            >
-
-        </div>
-
-        <div class="team-info">
-
-            <h3>Sydney Schulz</h3>
-
-            <p class="team-role">
-                Team Member
+            <p>
+                Campaign landing page and conversion strategy.
             </p>
 
-            <p class="team-description">
-                Contributed to digital campaign development, research,
-                creative strategy, and the group's final recommendations.
+        </a>
+
+
+
+        <a
+            href="email.html"
+            class="project-card"
+        >
+
+            <span class="project-number">
+                06
+            </span>
+
+            <h3>
+                Email Marketing
+            </h3>
+
+            <p>
+                Email messaging and customer engagement.
             </p>
 
-        </div>
+        </a>
 
-    </article>
 
-</div>
+    </div>
+
+</section>
+
+
+
+<footer>
+
+    <p>
+        Digital Marketing Semester Project © 2026
+    </p>
+
+</footer>
+
+
+</body>
+
+</html>
