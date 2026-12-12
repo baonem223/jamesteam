@@ -2,25 +2,43 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>UI/UX Audit | Digital Marketing Project</title>
 
     <link rel="stylesheet" href="style.css">
+<style>
+.audit-page { --audit-green:#657363; --audit-ink:#26352e; --audit-gold:#a66b16; }
+.audit-page .content-card h2 { margin-top:0; }
+.audit-page .audit-kpis,.audit-page .audit-evidence { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:18px; margin:22px 0; }
+.audit-page .audit-kpi,.audit-page .audit-evidence figure { background:#f4f3ee; border:1px solid #d5d9d2; border-radius:6px; padding:18px; margin:0; }
+.audit-kpi strong { display:block; font-size:2.4rem; color:var(--audit-ink); line-height:1.2; }
+.audit-page .audit-note { font-size:.9rem; color:#536057; }
+.audit-page .audit-chart { margin:20px 0; }
+.audit-page .audit-chart h3 { margin:18px 0 8px; font-size:1rem; }
+.audit-bar-row { display:grid; grid-template-columns:70px minmax(0,1fr) 42px; align-items:center; gap:10px; margin:7px 0; font-size:.9rem; }
+.audit-track { background:#e7e9e3; border-radius:4px; overflow:hidden; height:15px; }
+.audit-fill { display:block; height:100%; background:var(--audit-green); }
+.audit-fill.mobile { background:var(--audit-gold); }
+.audit-table-wrap { overflow-x:auto; }
+.audit-table { width:100%; border-collapse:collapse; font-size:.92rem; }
+.audit-table th,.audit-table td { padding:12px 10px; border-bottom:1px solid #d5d9d2; text-align:left; white-space:nowrap; }
+.audit-table th { background:#e8ece5; color:#26352e; }
+.audit-good { color:#28623c; font-weight:700; } .audit-warn { color:#925b13; font-weight:700; } .audit-bad { color:#a12b2b; font-weight:700; }
+.audit-page .audit-evidence img { margin:0 0 8px; border:1px solid #d5d9d2; }
+.audit-page details { margin-top:18px; } .audit-page summary { cursor:pointer; font-weight:700; color:#26352e; padding:10px 0; }
+.audit-page .audit-finding { border-left:3px solid #657363; padding-left:16px; margin:20px 0; }
+.audit-page .audit-finding h3 { margin-bottom:6px; }
+.audit-page .audit-finding p { margin-bottom:0; }
+.audit-page .audit-priority { font-size:.8rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; }
+@media(max-width:600px){.audit-page .content-card{padding:18px;} .audit-page h1{font-size:2rem;}}
 
+.ux-concept{background:#ff6b6b;color:#242424;padding:24px;border-radius:6px;margin:16px 0;}.ux-concept h3,.ux-concept p{color:#242424}.ux-concept .ux-cta{display:inline-block;background:#242424;color:white;padding:12px 20px;border-radius:4px;font-weight:bold}.ux-concept-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px;align-items:center}.ux-concept svg{width:100%;max-height:260px}.ux-contrast{padding:20px;background:#ff6b6b;border-radius:4px;font-weight:bold}.audit-page .audit-evidence img{width:100%;height:auto;display:block}.audit-page .ux-wrap td{white-space:normal;vertical-align:top}.ux-concept .ux-brand{font-weight:900;font-style:italic;font-size:1.6rem}.ux-concept .ux-small{font-size:.85rem}.ux-concept .ux-outline{display:inline-block;border:2px solid #242424;padding:10px 16px;margin-top:8px}.ux-concept .ux-deck{max-width:180px;margin:auto;display:block}
+</style>
 </head>
 
-
 <body>
-
-
-<!-- HEADER -->
 
 <header class="site-header">
 
@@ -30,10 +48,7 @@
             Digital Marketing Project
         </a>
 
-        <nav
-            id="primary-nav"
-            class="primary-navigation">
-        </nav>
+        <nav id="primary-nav" class="primary-navigation"></nav>
 
     </div>
 
@@ -41,236 +56,53 @@
 
 
 
-<!-- MAIN CONTENT -->
-
-<main class="page-container">
-
-
-    <p class="section-label">
-        WEBSITE AUDIT
-    </p>
-
-
-    <h1>
-        UI/UX Audit
-    </h1>
-
-
-    <p class="audit-intro">
-
-        Our UI/UX audit evaluates Sidetrack's website from
-        the perspective of the customer. We reviewed the
-        homepage, contact page, and product gallery to identify
-        strengths and areas for improvement. Our analysis
-        focused on navigation, visual design, readability,
-        accessibility, consistency, and the overall user
-        experience.
-
-    </p>
-
-
-
-    <!-- AUDIT SUMMARY -->
-
-    <section class="content-card">
-
-        <h2>
-            Audit Overview
-        </h2>
-
-        <p>
-
-            Sidetrack has a strong visual identity and a simple
-            website structure. The website uses a consistent
-            color scheme and provides customers with direct
-            access to products and contact information.
-            However, our audit identified several opportunities
-            to improve usability and accessibility.
-
-        </p>
-
-        <p>
-
-            Some important links and calls to action lack visual
-            prominence. Text and form elements also have low
-            contrast against the background. The product gallery
-            could benefit from more consistent photography and
-            larger navigation labels. In addition, the website
-            could provide more information about the physical
-            store, business hours, policies, and social media.
-
-        </p>
-
-    </section>
-
-
-
-    <!-- FULL AUDIT -->
-
-    <section class="content-card">
-
-        <h2>
-            Full UI/UX Audit
-        </h2>
-
-        <p>
-
-            The complete audit below includes our analysis of
-            the Homepage, Contact Page, and Product Gallery.
-
-        </p>
-
-
-        <div class="pdf-container">
-
-            <iframe
-                src="uiaudit.pdf"
-                title="Sidetrack UI UX Audit"
-                class="audit-pdf">
-            </iframe>
-
-        </div>
-
-
-        <a
-            href="uiaudit.pdf"
-            target="_blank"
-            class="button">
-            Open Full Audit
-        </a>
-
-    </section>
-
-
-
-    <!-- KEY FINDINGS -->
-
-    <section class="content-card">
-
-        <h2>
-            Key Findings
-        </h2>
-
-
-        <div class="findings-grid">
-
-
-            <div class="finding-card">
-
-                <h3>
-                    Homepage
-                </h3>
-
-                <p>
-
-                    The homepage has consistent branding and
-                    effective use of white space. However, the
-                    navigation links and "Shop now" button need
-                    stronger visual emphasis.
-
-                </p>
-
-            </div>
-
-
-
-            <div class="finding-card">
-
-                <h3>
-                    Contact Page
-                </h3>
-
-                <p>
-
-                    The contact form is simple and easy to
-                    understand. The page could improve
-                    readability by increasing contrast and
-                    adding business information and policies.
-
-                </p>
-
-            </div>
-
-
-
-            <div class="finding-card">
-
-                <h3>
-                    Product Gallery
-                </h3>
-
-                <p>
-
-                    The product grid makes products easy to
-                    locate, but inconsistent photography,
-                    small category navigation, and small
-                    product information reduce usability.
-
-                </p>
-
-            </div>
-
-
-        </div>
-
-    </section>
-
-
-
-    <!-- RECOMMENDATIONS -->
-
-    <section class="content-card">
-
-        <h2>
-            Recommendations
-        </h2>
-
-
-        <ul class="report-list">
-
-            <li>
-                Increase text and interface contrast to improve
-                accessibility and readability.
-            </li>
-
-            <li>
-                Make navigation links, product categories, and
-                calls to action larger and more noticeable.
-            </li>
-
-            <li>
-                Use consistent product photography and image
-                backgrounds throughout the product gallery.
-            </li>
-
-            <li>
-                Add the store address, business hours, social
-                media links, FAQs, and customer policies.
-            </li>
-
-            <li>
-                Add more photography of the shop, products, and
-                skate community to strengthen the brand identity.
-            </li>
-
-        </ul>
-
-    </section>
-
-
-</main>
-
-
-
-<!-- FOOTER -->
-
+<main class="page-container audit-page"><p class="section-label">WEBSITE AUDIT</p><h1>UI/UX Audit</h1><p>Evaluating SIDETRACK’s visual design, accessibility, navigation and customer shopping experience.</p>
+<section class="content-card"><h2>Audit Overview</h2><p>Our team reviewed the <a href="https://sidetracketc.bigcartel.com/">SIDETRACK online store</a> through the original October 2026 visual audit and updated screenshots and Lighthouse tests from December 12, 2026. The core assessment covers the homepage, Random Sticker Pack, SIDETRACK Shop Tee and Contact pages. The product gallery is supplementary evidence.</p><div class="audit-kpis"><div class="audit-kpi"><strong>4</strong>Core pages assessed</div><div class="audit-kpi"><strong>2.39:1</strong>Original homepage contrast measurement</div><div class="audit-kpi"><strong>91.4/100</strong>Average automated accessibility score</div></div><p>SIDETRACK has a distinctive visual identity and simple navigation, but first-time visitors need clearer product messaging, more readable interfaces and more complete shopping information.</p></section>
+<section class="content-card"><h2>Accessibility Assessment</h2><p>December Lighthouse accessibility results show generally strong automated scores, but automated tests do not establish full accessibility compliance.</p><div class="audit-chart">
+<h3>Homepage</h3>
+<div class="audit-bar-row"><span>Desktop</span><div class="audit-track" aria-hidden="true"><span class="audit-fill desktop" style="width:90%"></span></div><strong>90</strong></div>
+<div class="audit-bar-row"><span>Mobile</span><div class="audit-track" aria-hidden="true"><span class="audit-fill mobile" style="width:91%"></span></div><strong>91</strong></div>
+<h3>Random Sticker Pack</h3>
+<div class="audit-bar-row"><span>Desktop</span><div class="audit-track" aria-hidden="true"><span class="audit-fill desktop" style="width:92%"></span></div><strong>92</strong></div>
+<div class="audit-bar-row"><span>Mobile</span><div class="audit-track" aria-hidden="true"><span class="audit-fill mobile" style="width:92%"></span></div><strong>92</strong></div>
+<h3>SIDETRACK Shop Tee</h3>
+<div class="audit-bar-row"><span>Desktop</span><div class="audit-track" aria-hidden="true"><span class="audit-fill desktop" style="width:92%"></span></div><strong>92</strong></div>
+<div class="audit-bar-row"><span>Mobile</span><div class="audit-track" aria-hidden="true"><span class="audit-fill mobile" style="width:92%"></span></div><strong>92</strong></div>
+<h3>Contact</h3>
+<div class="audit-bar-row"><span>Desktop</span><div class="audit-track" aria-hidden="true"><span class="audit-fill desktop" style="width:91%"></span></div><strong>91</strong></div>
+<div class="audit-bar-row"><span>Mobile</span><div class="audit-track" aria-hidden="true"><span class="audit-fill mobile" style="width:91%"></span></div><strong>91</strong></div>
+</div><p class="audit-note">Desktop average: 91.25; mobile average: 91.5. Source: Google PageSpeed Insights, December 12, 2026.</p><h3>Text contrast</h3><p>The original audit measured a homepage contrast ratio of 2.39:1, below the WCAG AA minimum of 4.5:1 for normal text (3:1 for large text). This measurement has not been repeated.</p><div class="audit-evidence"><figure><div class="ux-contrast" style="color:white">Shop products</div><figcaption>Illustrative low-contrast white text on coral</figcaption></figure><figure><div class="ux-contrast" style="color:#242424">Shop products</div><figcaption>Proposed darker text on coral</figcaption></figure></div><p class="audit-note">Illustrative colors, not a new measurement of the live site. See <a href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html">WCAG contrast guidance</a>.</p></section><section class="content-card"><h2>Key UI &amp; UX Findings</h2><div class="audit-finding"><h3>Visual design (UI)</h3><p>Preserve the coral palette, handwritten headings and original artwork while improving contrast, product photography, typography and the prominence of navigation and buttons.</p></div><div class="audit-finding"><h3>Shopping experience (UX)</h3><p>Clarify what the business sells, place essential purchase details before the purchase action, reduce mobile scrolling and provide store information and customer policies.</p></div></section><section class="content-card"><h2>Page-by-Page Assessment</h2>
+<details open><summary>Homepage</summary><p><strong>Strengths:</strong> Distinctive branding, simple navigation and responsive featured product grid.</p><p><strong>Opportunity:</strong> The hero does not explain the business; the outlined CTA competes with the artwork.</p><p><strong>Recommended action:</strong> Add a descriptive introduction and solid CTA; reduce excess spacing.</p><div class="audit-evidence"><figure><a href="images/ux/home-desktop.webp"><img src="images/ux/home-desktop.webp" alt="December desktop homepage" loading="lazy"></a><figcaption>December desktop homepage</figcaption></figure><figure><a href="images/ux/home-mobile.webp"><img src="images/ux/home-mobile.webp" alt="December mobile homepage" loading="lazy"></a><figcaption>December mobile homepage</figcaption></figure><figure><a href="images/ux/original-home.webp"><img src="images/ux/original-home.webp" alt="October annotated homepage audit" loading="lazy"></a><figcaption>October annotated homepage audit</figcaption></figure></div></details>
+<details open><summary>Random Sticker Pack</summary><p><strong>Strengths:</strong> Large product photo, visible desktop price and purchase button.</p><p><strong>Opportunity:</strong> Mobile image pushes purchase controls below the initial viewport; payment messaging precedes the assortment description.</p><p><strong>Recommended action:</strong> Move the three-sticker randomized assortment disclosure above the purchase button and use a compact mobile gallery.</p><div class="audit-evidence"><figure><a href="images/ux/stickers-desktop.webp"><img src="images/ux/stickers-desktop.webp" alt="December desktop sticker product" loading="lazy"></a><figcaption>December desktop sticker product</figcaption></figure><figure><a href="images/ux/stickers-mobile.webp"><img src="images/ux/stickers-mobile.webp" alt="December mobile sticker product" loading="lazy"></a><figcaption>December mobile sticker product</figcaption></figure></div></details>
+<details open><summary>SIDETRACK Shop Tee</summary><p><strong>Strengths:</strong> Original audit found a clear main image and prominent cart button.</p><p><strong>Opportunity:</strong> Original audit found limited photography, small text and randomized shirt and ink colors. December mobile CLS was 0.294.</p><p><strong>Recommended action:</strong> Add alternate images, emphasize size selection and disclose randomized colors before purchase.</p><div class="audit-evidence"><figure><a href="images/ux/original-tee.webp"><img src="images/ux/original-tee.webp" alt="October annotated tee audit" loading="lazy"></a><figcaption>October annotated tee audit</figcaption></figure></div></details>
+<details open><summary>Contact</summary><p><strong>Strengths:</strong> Original audit found a simple centered form and identifiable send button.</p><p><strong>Opportunity:</strong> Original audit noted faint form labels and borders, missing store details and no expected response time.</p><p><strong>Recommended action:</strong> Improve form contrast and provide verified address, hours, policies and response expectations.</p><div class="audit-evidence"><figure><a href="images/ux/original-contact.webp"><img src="images/ux/original-contact.webp" alt="October annotated contact audit" loading="lazy"></a><figcaption>October annotated contact audit</figcaption></figure></div></details>
+<details open><summary>Product Gallery — supplementary</summary><p><strong>Strengths:</strong> Simple grid and prominent product imagery.</p><p><strong>Opportunity:</strong> Original audit noted inconsistent photography, small category labels and limited listings.</p><p><strong>Recommended action:</strong> Standardize photography, enlarge labels and expand catalog coverage.</p><div class="audit-evidence"><figure><a href="images/ux/original-gallery.webp"><img src="images/ux/original-gallery.webp" alt="October annotated gallery audit" loading="lazy"></a><figcaption>October annotated gallery audit</figcaption></figure></div></details>
+</section><section class="content-card"><h2>Product Catalog &amp; Omnichannel Experience</h2><p>SIDETRACK offers skateboards in its physical store, according to our team, but its online storefront focuses on apparel and stickers. The homepage skateboard imagery creates an expectation that visitors cannot currently fulfill online. The reason for this inventory gap is not confirmed.</p><p>Expand the catalog to show actual skateboard inventory, photography, prices, specifications and availability. If shipping or online sales are not feasible, create a digital showroom that directs visitors to the physical store.</p><div class="audit-table-wrap"><table class="audit-table ux-wrap"><thead><tr><th>Feature</th><th>Online storefront</th><th>Digital showroom</th></tr></thead><tbody><tr><td>Product details</td><td>Yes</td><td>Yes</td></tr><tr><td>Primary action</td><td>Add to cart</td><td>Inquire / visit store</td></tr><tr><td>Business benefit</td><td>Potential online sales</td><td>Potential in-store visits</td></tr></tbody></table></div></section>
+<section class="content-card"><h2>Proposed Design Improvements</h2><p>These non-interactive concepts illustrate recommendations, not changes made to the live store.</p><h3>Homepage concept</h3><div class="ux-concept" style="text-align:center"><p class="ux-brand">SIDETRACK</p><p class="ux-small">INDEPENDENT SKATE SHOP</p><h3>Built for Skate Culture.</h3><p>Shop original apparel and stickers online, or explore skateboards at our physical store.</p><span class="ux-cta">Explore products</span><br><span class="ux-outline">Explore in-store skateboards</span></div><h3>Skateboard product page concept</h3><div class="ux-concept"><p class="ux-brand" style="text-align:center">SIDETRACK</p><p class="ux-small">Products / Skateboards / Deck details</p><div class="ux-concept-grid"><svg class="ux-deck" viewBox="0 0 140 300" role="img" aria-label="Illustrative skateboard deck silhouette"><rect x="35" y="5" width="70" height="290" rx="35" fill="#242424"/><path d="M45 90 L95 150 L45 210" stroke="#ff6b6b" stroke-width="12" fill="none"/><g fill="#fff"><circle cx="55" cy="50" r="3"/><circle cx="85" cy="50" r="3"/><circle cx="55" cy="65" r="3"/><circle cx="85" cy="65" r="3"/><circle cx="55" cy="235" r="3"/><circle cx="85" cy="235" r="3"/><circle cx="55" cy="250" r="3"/><circle cx="85" cy="250" r="3"/></g></svg><div><h3>Skateboard Deck</h3><p><strong>In-store catalog concept</strong></p><p>Display verified brand, price, width, length, wheelbase, concave and stock status.</p><span class="ux-cta">Inquire about availability</span><br><span class="ux-outline">Visit our shop</span></div></div></div><p class="audit-note">Illustrative deck artwork; no specific inventory, pricing or sizes are asserted. Replace with verified product information before implementation.</p></section>
+<section class="content-card"><h2>Prioritized Recommendations</h2>
+<div class="audit-finding"><span class="audit-priority">High priority</span><h3>Clarify homepage messaging</h3><p>Explain the business and distinguish online products from in-store inventory.</p></div>
+<div class="audit-finding"><span class="audit-priority">High priority</span><h3>Improve contrast and CTA visibility</h3><p>Use readable text and prominent controls while retaining brand colors.</p></div>
+<div class="audit-finding"><span class="audit-priority">High priority</span><h3>Expand the skateboard catalog</h3><p>Offer online sales or an in-store showroom with verified details.</p></div>
+<div class="audit-finding"><span class="audit-priority">High priority</span><h3>Clarify purchase information</h3><p>Place randomized assortment and color disclosures before purchase.</p></div>
+<div class="audit-finding"><span class="audit-priority">Medium priority</span><h3>Improve mobile product layouts</h3><p>Reduce unnecessary spacing and prioritize essential product information.</p></div>
+<div class="audit-finding"><span class="audit-priority">Medium priority</span><h3>Improve product photography</h3><p>Use consistent backgrounds, alternate angles and lifestyle images.</p></div>
+<div class="audit-finding"><span class="audit-priority">Medium priority</span><h3>Strengthen customer trust</h3><p>Publish verified store details, policies and response expectations.</p></div>
+<div class="audit-finding"><span class="audit-priority">Ongoing priority</span><h3>Evaluate usability</h3><p>Test navigation, keyboard access and purchase flows after changes.</p></div>
+</section><section class="content-card"><h2>Supporting Documentation</h2><p><a href="uiaudit.pdf" target="_blank" rel="noopener">Open original annotated UI/UX audit (PDF)</a></p><details><summary>December Lighthouse accessibility evidence</summary><div class="audit-evidence">
+<figure><a href="images/audit/home-desktop.webp"><img src="images/audit/home-desktop.webp" alt="Home desktop Lighthouse results" loading="lazy"></a><figcaption>Home desktop Lighthouse results</figcaption></figure>
+<figure><a href="images/audit/home-mobile.webp"><img src="images/audit/home-mobile.webp" alt="Home mobile Lighthouse results" loading="lazy"></a><figcaption>Home mobile Lighthouse results</figcaption></figure>
+<figure><a href="images/audit/stickers-desktop.webp"><img src="images/audit/stickers-desktop.webp" alt="Stickers desktop Lighthouse results" loading="lazy"></a><figcaption>Stickers desktop Lighthouse results</figcaption></figure>
+<figure><a href="images/audit/stickers-mobile.webp"><img src="images/audit/stickers-mobile.webp" alt="Stickers mobile Lighthouse results" loading="lazy"></a><figcaption>Stickers mobile Lighthouse results</figcaption></figure>
+<figure><a href="images/audit/clothing-desktop.webp"><img src="images/audit/clothing-desktop.webp" alt="Clothing desktop Lighthouse results" loading="lazy"></a><figcaption>Clothing desktop Lighthouse results</figcaption></figure>
+<figure><a href="images/audit/clothing-mobile.webp"><img src="images/audit/clothing-mobile.webp" alt="Clothing mobile Lighthouse results" loading="lazy"></a><figcaption>Clothing mobile Lighthouse results</figcaption></figure>
+<figure><a href="images/audit/contact-desktop.webp"><img src="images/audit/contact-desktop.webp" alt="Contact desktop Lighthouse results" loading="lazy"></a><figcaption>Contact desktop Lighthouse results</figcaption></figure>
+<figure><a href="images/audit/contact-mobile.webp"><img src="images/audit/contact-mobile.webp" alt="Contact mobile Lighthouse results" loading="lazy"></a><figcaption>Contact mobile Lighthouse results</figcaption></figure>
+</div></details><p class="audit-note">The October report and December screenshots are observational evidence, not customer usability testing. The tee and contact visual findings are historical; automated accessibility scores are updated. No conversion impact has been measured.</p></section><section class="content-card"><h2>Conclusion</h2><p>SIDETRACK can preserve its distinctive identity while making its website more accessible, informative and representative of its physical store. Clearer messaging, better product information and a skateboard catalog could help customers make informed decisions and connect online browsing with in-store shopping.</p></section></main>
 <footer class="site-footer">
 
     <div class="footer-container">
 
-        <p>
-            Digital Marketing Semester Project
-        </p>
+        <p>Digital Marketing Semester Project</p>
 
         <p>
             © <span id="current-year"></span>
@@ -281,10 +113,7 @@
 </footer>
 
 
-
 <script src="js/navigation.js"></script>
 
-
 </body>
-
 </html>
