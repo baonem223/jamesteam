@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -8,83 +9,918 @@
     <title>Technical Audit | Digital Marketing Project</title>
 
     <link rel="stylesheet" href="style.css">
-<style>
-.audit-page { --audit-green:#657363; --audit-ink:#26352e; --audit-gold:#a66b16; }
-.audit-page .content-card h2 { margin-top:0; }
-.audit-page .audit-kpis,.audit-page .audit-evidence { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:18px; margin:22px 0; }
-.audit-page .audit-kpi,.audit-page .audit-evidence figure { background:#f4f3ee; border:1px solid #d5d9d2; border-radius:6px; padding:18px; margin:0; }
-.audit-kpi strong { display:block; font-size:2.4rem; color:var(--audit-ink); line-height:1.2; }
-.audit-page .audit-note { font-size:.9rem; color:#536057; }
-.audit-page .audit-chart { margin:20px 0; }
-.audit-page .audit-chart h3 { margin:18px 0 8px; font-size:1rem; }
-.audit-bar-row { display:grid; grid-template-columns:70px minmax(0,1fr) 42px; align-items:center; gap:10px; margin:7px 0; font-size:.9rem; }
-.audit-track { background:#e7e9e3; border-radius:4px; overflow:hidden; height:15px; }
-.audit-fill { display:block; height:100%; background:var(--audit-green); }
-.audit-fill.mobile { background:var(--audit-gold); }
-.audit-table-wrap { overflow-x:auto; }
-.audit-table { width:100%; border-collapse:collapse; font-size:.92rem; }
-.audit-table th,.audit-table td { padding:12px 10px; border-bottom:1px solid #d5d9d2; text-align:left; white-space:nowrap; }
-.audit-table th { background:#e8ece5; color:#26352e; }
-.audit-good { color:#28623c; font-weight:700; } .audit-warn { color:#925b13; font-weight:700; } .audit-bad { color:#a12b2b; font-weight:700; }
-.audit-page .audit-evidence img { margin:0 0 8px; border:1px solid #d5d9d2; }
-.audit-page details { margin-top:18px; } .audit-page summary { cursor:pointer; font-weight:700; color:#26352e; padding:10px 0; }
-.audit-page .audit-finding { border-left:3px solid #657363; padding-left:16px; margin:20px 0; }
-.audit-page .audit-finding h3 { margin-bottom:6px; }
-.audit-page .audit-finding p { margin-bottom:0; }
-.audit-page .audit-priority { font-size:.8rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; }
-@media(max-width:600px){.audit-page .content-card{padding:18px;} .audit-page h1{font-size:2rem;}}
-</style>
+
+    <style>
+        .audit-page {
+            --audit-green: #657363;
+            --audit-ink: #26352e;
+            --audit-gold: #a66b16;
+        }
+
+        .audit-page .content-card h2 {
+            margin-top: 0;
+        }
+
+        .audit-page .audit-kpis,
+        .audit-page .audit-evidence {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+            gap: 18px;
+            margin: 22px 0;
+        }
+
+        .audit-page .audit-kpi,
+        .audit-page .audit-evidence figure {
+            background: #f4f3ee;
+            border: 1px solid #d5d9d2;
+            border-radius: 6px;
+            padding: 18px;
+            margin: 0;
+        }
+
+        .audit-kpi strong {
+            display: block;
+            font-size: 2.4rem;
+            color: var(--audit-ink);
+            line-height: 1.2;
+        }
+
+        .audit-page .audit-note {
+            font-size: .9rem;
+            color: #536057;
+        }
+
+        .audit-page .audit-chart {
+            margin: 20px 0;
+        }
+
+        .audit-page .audit-chart h3 {
+            margin: 18px 0 8px;
+            font-size: 1rem;
+        }
+
+        .audit-bar-row {
+            display: grid;
+            grid-template-columns: 70px minmax(0, 1fr) 42px;
+            align-items: center;
+            gap: 10px;
+            margin: 7px 0;
+            font-size: .9rem;
+        }
+
+        .audit-track {
+            background: #e7e9e3;
+            border-radius: 4px;
+            overflow: hidden;
+            height: 15px;
+        }
+
+        .audit-fill {
+            display: block;
+            height: 100%;
+            background: var(--audit-green);
+        }
+
+        .audit-fill.mobile {
+            background: var(--audit-gold);
+        }
+
+        .audit-table-wrap {
+            overflow-x: auto;
+        }
+
+        .audit-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: .92rem;
+        }
+
+        .audit-table th,
+        .audit-table td {
+            padding: 12px 10px;
+            border-bottom: 1px solid #d5d9d2;
+            text-align: left;
+            white-space: nowrap;
+        }
+
+        .audit-table th {
+            background: #e8ece5;
+            color: #26352e;
+        }
+
+        .audit-good {
+            color: #28623c;
+            font-weight: 700;
+        }
+
+        .audit-warn {
+            color: #925b13;
+            font-weight: 700;
+        }
+
+        .audit-bad {
+            color: #a12b2b;
+            font-weight: 700;
+        }
+
+        .audit-page .audit-evidence img {
+            margin: 0 0 8px;
+            border: 1px solid #d5d9d2;
+        }
+
+        .audit-page details {
+            margin-top: 18px;
+        }
+
+        .audit-page summary {
+            cursor: pointer;
+            font-weight: 700;
+            color: #26352e;
+            padding: 10px 0;
+        }
+
+        .audit-page .audit-finding {
+            border-left: 3px solid #657363;
+            padding-left: 16px;
+            margin: 20px 0;
+        }
+
+        .audit-page .audit-finding h3 {
+            margin-bottom: 6px;
+        }
+
+        .audit-page .audit-finding p {
+            margin-bottom: 0;
+        }
+
+        .audit-page .audit-priority {
+            font-size: .8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: .06em;
+        }
+
+        @media (max-width: 600px) {
+            .audit-page .content-card {
+                padding: 18px;
+            }
+
+            .audit-page h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-<header class="site-header">
+    <!-- SITE HEADER -->
 
-    <div class="header-container">
+    <header class="site-header">
+        <div class="header-container">
 
-        <a href="index.html" class="site-logo">
-            Digital Marketing Project
-        </a>
+            <a href="index.html" class="site-logo">
+                Digital Marketing Project
+            </a>
 
-        <nav id="primary-nav" class="primary-navigation"></nav>
+            <nav id="primary-nav" class="primary-navigation"></nav>
 
-    </div>
+        </div>
+    </header>
 
-</header>
 
+    <!-- MAIN PAGE CONTENT -->
 
-<main class="page-container audit-page">
-<p class="section-label">WEBSITE AUDIT</p>
-<h1>Technical &amp; Performance Audit</h1>
-<p>Evaluating SIDETRACK’s website speed, visual stability, mobile performance and security to identify opportunities for a smoother shopping experience.</p>
-<section class="content-card"><h2>Audit Overview</h2>
-<p>Our team evaluated the <a href="https://sidetracketc.bigcartel.com/">SIDETRACK online store</a> using Google PageSpeed Insights and SecurityHeaders.com on December 12, 2026. Performance testing covered the homepage, Random Sticker Pack product page, SIDETRACK Shop Tee product page and contact page on desktop and mobile.</p>
-<div class="audit-kpis"><div class="audit-kpi"><strong>87.5</strong>Average desktop score</div><div class="audit-kpi"><strong>68.8</strong>Average mobile score</div><div class="audit-kpi"><strong>A</strong>Homepage security header grade</div></div>
-<p class="audit-note">Eight Lighthouse lab tests across four pages. Results may vary between runs and do not represent measured real-user experience.</p></section>
-<section class="content-card"><h2>Performance Comparison</h2><p>Every tested page performed better on desktop than mobile.</p><div class="audit-chart"><h3>Homepage</h3><div class="audit-bar-row"><span>Desktop</span><div class="audit-track" aria-hidden="true"><span class="audit-fill desktop" style="width:99%"></span></div><strong>99</strong></div><div class="audit-bar-row"><span>Mobile</span><div class="audit-track" aria-hidden="true"><span class="audit-fill mobile" style="width:78%"></span></div><strong>78</strong></div><h3>Random Sticker Pack</h3><div class="audit-bar-row"><span>Desktop</span><div class="audit-track" aria-hidden="true"><span class="audit-fill desktop" style="width:82%"></span></div><strong>82</strong></div><div class="audit-bar-row"><span>Mobile</span><div class="audit-track" aria-hidden="true"><span class="audit-fill mobile" style="width:65%"></span></div><strong>65</strong></div><h3>SIDETRACK Shop Tee</h3><div class="audit-bar-row"><span>Desktop</span><div class="audit-track" aria-hidden="true"><span class="audit-fill desktop" style="width:72%"></span></div><strong>72</strong></div><div class="audit-bar-row"><span>Mobile</span><div class="audit-track" aria-hidden="true"><span class="audit-fill mobile" style="width:51%"></span></div><strong>51</strong></div><h3>Contact</h3><div class="audit-bar-row"><span>Desktop</span><div class="audit-track" aria-hidden="true"><span class="audit-fill desktop" style="width:97%"></span></div><strong>97</strong></div><div class="audit-bar-row"><span>Mobile</span><div class="audit-track" aria-hidden="true"><span class="audit-fill mobile" style="width:81%"></span></div><strong>81</strong></div></div><p class="audit-note">Scores out of 100: 90–100 good, 50–89 needs improvement, 0–49 poor.</p><h3>Detailed Test Results</h3><div class="audit-table-wrap" tabindex="0" role="region" aria-label="Scrollable performance results"><table class="audit-table"><thead><tr><th scope="col">Page</th><th scope="col">Device</th><th scope="col">Score</th><th scope="col">FCP</th><th scope="col">LCP</th><th scope="col">TBT</th><th scope="col">CLS</th><th scope="col">SI</th></tr></thead><tbody><tr><th scope="row">Homepage</th><td>Desktop</td><td class="audit-good">99</td><td>0.5 s</td><td>0.9 s</td><td>50 ms</td><td>0</td><td>0.5 s</td></tr><tr><th scope="row">Homepage</th><td>Mobile</td><td class="audit-warn">78</td><td>1.8 s</td><td>5.5 s</td><td>70 ms</td><td>0</td><td>2.2 s</td></tr><tr><th scope="row">Random Sticker Pack</th><td>Desktop</td><td class="audit-warn">82</td><td>0.9 s</td><td>2.6 s</td><td>140 ms</td><td>0.004</td><td>1.1 s</td></tr><tr><th scope="row">Random Sticker Pack</th><td>Mobile</td><td class="audit-warn">65</td><td>3.5 s</td><td>10.3 s</td><td>170 ms</td><td>0</td><td>3.7 s</td></tr><tr><th scope="row">SIDETRACK Shop Tee</th><td>Desktop</td><td class="audit-warn">72</td><td>0.9 s</td><td>1.8 s</td><td>420 ms</td><td>0.006</td><td>1.3 s</td></tr><tr><th scope="row">SIDETRACK Shop Tee</th><td>Mobile</td><td class="audit-warn">51</td><td>3.6 s</td><td>15.2 s</td><td>110 ms</td><td>0.294</td><td>3.6 s</td></tr><tr><th scope="row">Contact</th><td>Desktop</td><td class="audit-good">97</td><td>0.6 s</td><td>0.6 s</td><td>130 ms</td><td>0</td><td>1.2 s</td></tr><tr><th scope="row">Contact</th><td>Mobile</td><td class="audit-warn">81</td><td>2.8 s</td><td>2.8 s</td><td>380 ms</td><td>0.001</td><td>3.8 s</td></tr></tbody></table></div><p class="audit-note">FCP: First Contentful Paint; LCP: Largest Contentful Paint; TBT: Total Blocking Time; CLS: Cumulative Layout Shift; SI: Speed Index.</p></section>
-<section class="content-card"><h2>Key Findings</h2>
-<div class="audit-finding"><h3>Slow mobile loading</h3><p>All four mobile LCP measurements exceed the 2.5-second target. The Shop Tee and Sticker Pack pages recorded 15.2 and 10.3 seconds respectively, potentially discouraging customers from browsing or purchasing.</p></div>
-<div class="audit-finding"><h3>Product page visual instability</h3><p>The Shop Tee mobile page recorded a CLS of 0.294, exceeding the 0.1 target. Unexpected layout shifts may interfere with product browsing and purchasing.</p></div>
-<div class="audit-finding"><h3>Responsiveness concerns</h3><p>Total Blocking Time reached 420 ms on the desktop Shop Tee page and 380 ms on the mobile Contact page. These results suggest opportunities to reduce main-thread blocking.</p></div></section>
-<section class="content-card"><h2>Security Assessment</h2><p>The homepage received an A grade from SecurityHeaders.com. Five of six evaluated headers were present.</p><div class="audit-table-wrap"><table class="audit-table"><thead><tr><th scope="col">Security header</th><th scope="col">Status</th></tr></thead><tbody><tr><th scope="row">Content-Security-Policy</th><td class="audit-good">Present</td></tr><tr><th scope="row">Referrer-Policy</th><td class="audit-good">Present</td></tr><tr><th scope="row">Strict-Transport-Security</th><td class="audit-good">Present</td></tr><tr><th scope="row">X-Content-Type-Options</th><td class="audit-good">Present</td></tr><tr><th scope="row">X-Frame-Options</th><td class="audit-good">Present</td></tr><tr><th scope="row">Permissions-Policy</th><td class="audit-bad">Missing</td></tr></tbody></table></div><p>The missing Permissions-Policy header could help restrict access to unnecessary browser features. Because SIDETRACK uses Big Cartel, configuration changes may require platform support.</p><p class="audit-note">This test covers homepage response headers only; it does not establish certificate validity or comprehensive website security.</p><details><summary>View security report</summary><a href="images/audit/security.webp"><img src="images/audit/security.webp" alt="SecurityHeaders report showing grade A and missing Permissions-Policy" loading="lazy"></a></details></section>
-<section class="content-card"><h2>Performance Evidence</h2><p>Expand each page to review the original desktop and mobile test screenshots. Select an image to view it at full size.</p><details><summary>Homepage</summary><div class="audit-evidence"><figure><a href="images/audit/home-desktop.webp"><img src="images/audit/home-desktop.webp" alt="Homepage desktop PageSpeed Insights results" loading="lazy"></a><figcaption>Desktop results</figcaption></figure><figure><a href="images/audit/home-mobile.webp"><img src="images/audit/home-mobile.webp" alt="Homepage mobile PageSpeed Insights results" loading="lazy"></a><figcaption>Mobile results</figcaption></figure></div></details><details><summary>Random Sticker Pack</summary><div class="audit-evidence"><figure><a href="images/audit/stickers-desktop.webp"><img src="images/audit/stickers-desktop.webp" alt="Random Sticker Pack desktop PageSpeed Insights results" loading="lazy"></a><figcaption>Desktop results</figcaption></figure><figure><a href="images/audit/stickers-mobile.webp"><img src="images/audit/stickers-mobile.webp" alt="Random Sticker Pack mobile PageSpeed Insights results" loading="lazy"></a><figcaption>Mobile results</figcaption></figure></div></details><details><summary>SIDETRACK Shop Tee</summary><div class="audit-evidence"><figure><a href="images/audit/clothing-desktop.webp"><img src="images/audit/clothing-desktop.webp" alt="SIDETRACK Shop Tee desktop PageSpeed Insights results" loading="lazy"></a><figcaption>Desktop results</figcaption></figure><figure><a href="images/audit/clothing-mobile.webp"><img src="images/audit/clothing-mobile.webp" alt="SIDETRACK Shop Tee mobile PageSpeed Insights results" loading="lazy"></a><figcaption>Mobile results</figcaption></figure></div></details><details><summary>Contact</summary><div class="audit-evidence"><figure><a href="images/audit/contact-desktop.webp"><img src="images/audit/contact-desktop.webp" alt="Contact desktop PageSpeed Insights results" loading="lazy"></a><figcaption>Desktop results</figcaption></figure><figure><a href="images/audit/contact-mobile.webp"><img src="images/audit/contact-mobile.webp" alt="Contact mobile PageSpeed Insights results" loading="lazy"></a><figcaption>Mobile results</figcaption></figure></div></details></section><section class="content-card"><h2>Prioritized Recommendations</h2><div class="audit-finding"><span class="audit-priority">High priority</span><h3>Optimize product images</h3><p>Compress product images and use appropriately sized files and modern formats where supported. Start with the Shop Tee and Sticker Pack pages; inspect Lighthouse diagnostics to confirm the causes of slow LCP.</p></div><div class="audit-finding"><span class="audit-priority">High priority</span><h3>Improve mobile loading</h3><p>Prioritize essential content and defer nonessential resources where possible. Aim for LCP of 2.5 seconds or less.</p></div><div class="audit-finding"><span class="audit-priority">High priority</span><h3>Improve product page stability</h3><p>Reserve space for product images and dynamically loaded elements to reduce layout shifts on the Shop Tee page. Aim for CLS of 0.1 or less.</p></div><div class="audit-finding"><span class="audit-priority">Medium priority</span><h3>Reduce main-thread blocking</h3><p>Review scripts and third-party integrations on the Shop Tee and Contact pages, removing unnecessary resources where the platform permits.</p></div><div class="audit-finding"><span class="audit-priority">Low priority</span><h3>Strengthen security configuration</h3><p>Consult Big Cartel about Permissions-Policy support while maintaining existing security headers.</p></div></section><section class="content-card"><h2>Conclusion</h2><p>SIDETRACK demonstrates stronger desktop than mobile performance and a strong homepage security header configuration. Improving mobile product loading and visual stability should be the primary technical priorities to support a smoother shopping experience and reduce potential customer abandonment.</p><p class="audit-note">Sources: <a href="https://pagespeed.web.dev/">Google PageSpeed Insights</a> and <a href="https://securityheaders.com/">SecurityHeaders.com</a>, December 12, 2026.</p></section></main>
+    <main class="page-container audit-page">
 
-<footer class="site-footer">
+        <p class="section-label">WEBSITE AUDIT</p>
 
-    <div class="footer-container">
-
-        <p>Digital Marketing Semester Project</p>
+        <h1>Technical &amp; Performance Audit</h1>
 
         <p>
-            © <span id="current-year"></span>
+            Evaluating SIDETRACK’s website speed, visual stability, mobile
+            performance and security to identify opportunities for a smoother
+            shopping experience.
         </p>
 
-    </div>
 
-</footer>
+        <!-- AUDIT OVERVIEW -->
+
+        <section class="content-card">
+
+            <h2>Audit Overview</h2>
+
+            <p>
+                Our team evaluated the
+                <a href="https://sidetracketc.bigcartel.com/">SIDETRACK online store</a>
+                using Google PageSpeed Insights and SecurityHeaders. Performance testing covered the homepage,
+                Random Sticker Pack product page, SIDETRACK Shop Tee product
+                page and contact page on desktop and mobile.
+            </p>
+
+            <div class="audit-kpis">
+
+                <div class="audit-kpi">
+                    <strong>87.5</strong>
+                    Average desktop score
+                </div>
+
+                <div class="audit-kpi">
+                    <strong>68.8</strong>
+                    Average mobile score
+                </div>
+
+                <div class="audit-kpi">
+                    <strong>A</strong>
+                    Homepage security header grade
+                </div>
+
+            </div>
+
+            <p class="audit-note">
+                Eight Lighthouse lab tests across four pages. Results may
+                vary between runs and do not represent measured real-user
+                experience.
+            </p>
+
+        </section>
 
 
-<script src="js/navigation.js"></script>
+        <!-- PERFORMANCE COMPARISON -->
+
+        <section class="content-card">
+
+            <h2>Performance Comparison</h2>
+
+            <p>
+                Every tested page performed better on desktop than mobile.
+            </p>
+
+            <div class="audit-chart">
+
+                <!-- Homepage -->
+
+                <h3>Homepage</h3>
+
+                <div class="audit-bar-row">
+                    <span>Desktop</span>
+
+                    <div class="audit-track" aria-hidden="true">
+                        <span class="audit-fill desktop" style="width: 99%"></span>
+                    </div>
+
+                    <strong>99</strong>
+                </div>
+
+                <div class="audit-bar-row">
+                    <span>Mobile</span>
+
+                    <div class="audit-track" aria-hidden="true">
+                        <span class="audit-fill mobile" style="width: 78%"></span>
+                    </div>
+
+                    <strong>78</strong>
+                </div>
+
+
+                <!-- Random Sticker Pack -->
+
+                <h3>Random Sticker Pack</h3>
+
+                <div class="audit-bar-row">
+                    <span>Desktop</span>
+
+                    <div class="audit-track" aria-hidden="true">
+                        <span class="audit-fill desktop" style="width: 82%"></span>
+                    </div>
+
+                    <strong>82</strong>
+                </div>
+
+                <div class="audit-bar-row">
+                    <span>Mobile</span>
+
+                    <div class="audit-track" aria-hidden="true">
+                        <span class="audit-fill mobile" style="width: 65%"></span>
+                    </div>
+
+                    <strong>65</strong>
+                </div>
+
+
+                <!-- SIDETRACK Shop Tee -->
+
+                <h3>Shop Tee</h3>
+
+                <div class="audit-bar-row">
+                    <span>Desktop</span>
+
+                    <div class="audit-track" aria-hidden="true">
+                        <span class="audit-fill desktop" style="width: 72%"></span>
+                    </div>
+
+                    <strong>72</strong>
+                </div>
+
+                <div class="audit-bar-row">
+                    <span>Mobile</span>
+
+                    <div class="audit-track" aria-hidden="true">
+                        <span class="audit-fill mobile" style="width: 51%"></span>
+                    </div>
+
+                    <strong>51</strong>
+                </div>
+
+
+                <!-- Contact -->
+
+                <h3>Contact</h3>
+
+                <div class="audit-bar-row">
+                    <span>Desktop</span>
+
+                    <div class="audit-track" aria-hidden="true">
+                        <span class="audit-fill desktop" style="width: 97%"></span>
+                    </div>
+
+                    <strong>97</strong>
+                </div>
+
+                <div class="audit-bar-row">
+                    <span>Mobile</span>
+
+                    <div class="audit-track" aria-hidden="true">
+                        <span class="audit-fill mobile" style="width: 81%"></span>
+                    </div>
+
+                    <strong>81</strong>
+                </div>
+
+            </div>
+
+            <p class="audit-note">
+                Scores out of 100: 90–100 good, 50–89 needs improvement,
+                0–49 poor.
+            </p>
+
+
+            <!-- DETAILED TEST RESULTS -->
+
+            <h3>Detailed Test Results</h3>
+
+            <div class="audit-table-wrap"
+                 tabindex="0"
+                 role="region"
+                 aria-label="Scrollable performance results">
+
+                <table class="audit-table">
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Page</th>
+                            <th scope="col">Device</th>
+                            <th scope="col">Score</th>
+                            <th scope="col">FCP</th>
+                            <th scope="col">LCP</th>
+                            <th scope="col">TBT</th>
+                            <th scope="col">CLS</th>
+                            <th scope="col">SI</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <th scope="row">Homepage</th>
+                            <td>Desktop</td>
+                            <td class="audit-good">99</td>
+                            <td>0.5 s</td>
+                            <td>0.9 s</td>
+                            <td>50 ms</td>
+                            <td>0</td>
+                            <td>0.5 s</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Homepage</th>
+                            <td>Mobile</td>
+                            <td class="audit-warn">78</td>
+                            <td>1.8 s</td>
+                            <td>5.5 s</td>
+                            <td>70 ms</td>
+                            <td>0</td>
+                            <td>2.2 s</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Random Sticker Pack</th>
+                            <td>Desktop</td>
+                            <td class="audit-warn">82</td>
+                            <td>0.9 s</td>
+                            <td>2.6 s</td>
+                            <td>140 ms</td>
+                            <td>0.004</td>
+                            <td>1.1 s</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Random Sticker Pack</th>
+                            <td>Mobile</td>
+                            <td class="audit-warn">65</td>
+                            <td>3.5 s</td>
+                            <td>10.3 s</td>
+                            <td>170 ms</td>
+                            <td>0</td>
+                            <td>3.7 s</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Shop Tee</th>
+                            <td>Desktop</td>
+                            <td class="audit-warn">72</td>
+                            <td>0.9 s</td>
+                            <td>1.8 s</td>
+                            <td>420 ms</td>
+                            <td>0.006</td>
+                            <td>1.3 s</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Shop Tee</th>
+                            <td>Mobile</td>
+                            <td class="audit-warn">51</td>
+                            <td>3.6 s</td>
+                            <td>15.2 s</td>
+                            <td>110 ms</td>
+                            <td>0.294</td>
+                            <td>3.6 s</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Contact</th>
+                            <td>Desktop</td>
+                            <td class="audit-good">97</td>
+                            <td>0.6 s</td>
+                            <td>0.6 s</td>
+                            <td>130 ms</td>
+                            <td>0</td>
+                            <td>1.2 s</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Contact</th>
+                            <td>Mobile</td>
+                            <td class="audit-warn">81</td>
+                            <td>2.8 s</td>
+                            <td>2.8 s</td>
+                            <td>380 ms</td>
+                            <td>0.001</td>
+                            <td>3.8 s</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p class="audit-note">
+                FCP: First Contentful Paint;
+                LCP: Largest Contentful Paint;
+                TBT: Total Blocking Time;
+                CLS: Cumulative Layout Shift;
+                SI: Speed Index.
+            </p>
+
+        </section>
+
+
+        <!-- KEY FINDINGS -->
+
+        <section class="content-card">
+
+            <h2>Key Findings</h2>
+
+            <div class="audit-finding">
+
+                <h3>Slow mobile loading</h3>
+
+                <p>
+                    All four mobile LCP measurements exceed the 2.5-second
+                    target. The Shop Tee and Sticker Pack pages recorded
+                    15.2 and 10.3 seconds respectively, potentially
+                    discouraging customers from browsing or purchasing.
+                </p>
+
+            </div>
+
+            <div class="audit-finding">
+
+                <h3>Product page visual instability</h3>
+
+                <p>
+                    The Shop Tee mobile page recorded a CLS of 0.294,
+                    exceeding the 0.1 target. Unexpected layout shifts
+                    may interfere with product browsing and purchasing.
+                </p>
+
+            </div>
+
+            <div class="audit-finding">
+
+                <h3>Responsiveness concerns</h3>
+
+                <p>
+                    Total Blocking Time reached 420 ms on the desktop
+                    Shop Tee page and 380 ms on the mobile Contact page.
+                    These results suggest opportunities to reduce
+                    main-thread blocking.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECURITY ASSESSMENT -->
+
+        <section class="content-card">
+
+            <h2>Security Assessment</h2>
+
+            <p>
+                The homepage received an A grade from SecurityHeaders.
+                Five of six evaluated headers were present.
+            </p>
+
+            <div class="audit-table-wrap">
+
+                <table class="audit-table">
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Security header</th>
+                            <th scope="col">Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <th scope="row">Content-Security-Policy</th>
+                            <td class="audit-good">Present</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Referrer-Policy</th>
+                            <td class="audit-good">Present</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Strict-Transport-Security</th>
+                            <td class="audit-good">Present</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">X-Content-Type-Options</th>
+                            <td class="audit-good">Present</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">X-Frame-Options</th>
+                            <td class="audit-good">Present</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Permissions-Policy</th>
+                            <td class="audit-bad">Missing</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p>
+                The missing Permissions-Policy header could help restrict
+                access to unnecessary browser features. Because SIDETRACK
+                uses Big Cartel, configuration changes may require
+                platform support.
+            </p>
+
+            <p class="audit-note">
+                This test covers homepage response headers only; it does
+                not establish certificate validity or comprehensive
+                website security.
+            </p>
+
+            <details>
+
+                <summary>View security report</summary>
+
+                <a href="images/audit/security.webp">
+                    <img src="images/audit/security.webp"
+                         alt="SecurityHeaders report showing grade A and missing Permissions-Policy"
+                         loading="lazy">
+                </a>
+
+            </details>
+
+        </section>
+
+
+        <!-- PERFORMANCE EVIDENCE -->
+
+        <section class="content-card">
+
+            <h2>Performance Evidence</h2>
+
+            <p>
+                Expand each page to review the original desktop and mobile
+                test screenshots. Select an image to view it at full size.
+            </p>
+
+
+            <!-- Homepage Evidence -->
+
+            <details>
+
+                <summary>Homepage</summary>
+
+                <div class="audit-evidence">
+
+                    <figure>
+
+                        <a href="images/audit/home-desktop.webp">
+                            <img src="images/audit/home-desktop.webp"
+                                 alt="Homepage desktop PageSpeed Insights results"
+                                 loading="lazy">
+                        </a>
+
+                        <figcaption>Desktop results</figcaption>
+
+                    </figure>
+
+                    <figure>
+
+                        <a href="images/audit/home-mobile.webp">
+                            <img src="images/audit/home-mobile.webp"
+                                 alt="Homepage mobile PageSpeed Insights results"
+                                 loading="lazy">
+                        </a>
+
+                        <figcaption>Mobile results</figcaption>
+
+                    </figure>
+
+                </div>
+
+            </details>
+
+
+            <!-- Random Sticker Pack Evidence -->
+
+            <details>
+
+                <summary>Random Sticker Pack</summary>
+
+                <div class="audit-evidence">
+
+                    <figure>
+
+                        <a href="images/audit/stickers-desktop.webp">
+                            <img src="images/audit/stickers-desktop.webp"
+                                 alt="Random Sticker Pack desktop PageSpeed Insights results"
+                                 loading="lazy">
+                        </a>
+
+                        <figcaption>Desktop results</figcaption>
+
+                    </figure>
+
+                    <figure>
+
+                        <a href="images/audit/stickers-mobile.webp">
+                            <img src="images/audit/stickers-mobile.webp"
+                                 alt="Random Sticker Pack mobile PageSpeed Insights results"
+                                 loading="lazy">
+                        </a>
+
+                        <figcaption>Mobile results</figcaption>
+
+                    </figure>
+
+                </div>
+
+            </details>
+
+
+            <!-- SIDETRACK Shop Tee Evidence -->
+
+            <details>
+
+                <summary>SIDETRACK Shop Tee</summary>
+
+                <div class="audit-evidence">
+
+                    <figure>
+
+                        <a href="images/audit/clothing-desktop.webp">
+                            <img src="images/audit/clothing-desktop.webp"
+                                 alt="SIDETRACK Shop Tee desktop PageSpeed Insights results"
+                                 loading="lazy">
+                        </a>
+
+                        <figcaption>Desktop results</figcaption>
+
+                    </figure>
+
+                    <figure>
+
+                        <a href="images/audit/clothing-mobile.webp">
+                            <img src="images/audit/clothing-mobile.webp"
+                                 alt="SIDETRACK Shop Tee mobile PageSpeed Insights results"
+                                 loading="lazy">
+                        </a>
+
+                        <figcaption>Mobile results</figcaption>
+
+                    </figure>
+
+                </div>
+
+            </details>
+
+
+            <!-- Contact Evidence -->
+
+            <details>
+
+                <summary>Contact</summary>
+
+                <div class="audit-evidence">
+
+                    <figure>
+
+                        <a href="images/audit/contact-desktop.webp">
+                            <img src="images/audit/contact-desktop.webp"
+                                 alt="Contact desktop PageSpeed Insights results"
+                                 loading="lazy">
+                        </a>
+
+                        <figcaption>Desktop results</figcaption>
+
+                    </figure>
+
+                    <figure>
+
+                        <a href="images/audit/contact-mobile.webp">
+                            <img src="images/audit/contact-mobile.webp"
+                                 alt="Contact mobile PageSpeed Insights results"
+                                 loading="lazy">
+                        </a>
+
+                        <figcaption>Mobile results</figcaption>
+
+                    </figure>
+
+                </div>
+
+            </details>
+
+        </section>
+
+
+        <!-- PRIORITIZED RECOMMENDATIONS -->
+
+        <section class="content-card">
+
+            <h2>Prioritized Recommendations</h2>
+
+            <div class="audit-finding">
+
+                <span class="audit-priority">High priority</span>
+
+                <h3>Optimize product images</h3>
+
+                <p>
+                    Compress product images and use appropriately sized
+                    files and modern formats where supported. Start with
+                    the Shop Tee and Sticker Pack pages; inspect Lighthouse
+                    diagnostics to confirm the causes of slow LCP.
+                </p>
+
+            </div>
+
+            <div class="audit-finding">
+
+                <span class="audit-priority">High priority</span>
+
+                <h3>Improve mobile loading</h3>
+
+                <p>
+                    Prioritize essential content and defer nonessential
+                    resources where possible. Aim for LCP of 2.5 seconds
+                    or less.
+                </p>
+
+            </div>
+
+            <div class="audit-finding">
+
+                <span class="audit-priority">High priority</span>
+
+                <h3>Improve product page stability</h3>
+
+                <p>
+                    Reserve space for product images and dynamically
+                    loaded elements to reduce layout shifts on the Shop
+                    Tee page. Aim for CLS of 0.1 or less.
+                </p>
+
+            </div>
+
+            <div class="audit-finding">
+
+                <span class="audit-priority">Medium priority</span>
+
+                <h3>Reduce main-thread blocking</h3>
+
+                <p>
+                    Review scripts and third-party integrations on the
+                    Shop Tee and Contact pages, removing unnecessary
+                    resources where the platform permits.
+                </p>
+
+            </div>
+
+            <div class="audit-finding">
+
+                <span class="audit-priority">Low priority</span>
+
+                <h3>Strengthen security configuration</h3>
+
+                <p>
+                    Consult Big Cartel about Permissions-Policy support
+                    while maintaining existing security headers.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONCLUSION -->
+
+        <section class="content-card">
+
+            <h2>Conclusion</h2>
+
+            <p>
+                SIDETRACK demonstrates stronger desktop than mobile
+                performance and a strong homepage security header
+                configuration. Improving mobile product loading and
+                visual stability should be the primary technical
+                priorities to support a smoother shopping experience
+                and reduce potential customer abandonment.
+            </p>
+
+            <p class="audit-note">
+                Sources:
+                <a href="https://pagespeed.web.dev/">Google PageSpeed Insights</a>
+                and
+                <a href="https://securityheaders.com/">SecurityHeaders.com</a>,
+                December 12, 2026.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- SITE FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <p>Digital Marketing Semester Project</p>
+
+            <p>
+                © <span id="current-year"></span>
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/navigation.js"></script>
 
 </body>
+
 </html>
