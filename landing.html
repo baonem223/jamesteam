@@ -1,193 +1,292 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-
-    <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
-
-    <title>Campaign Landing Page</title>
-
-    <link rel="stylesheet" href="style.css">
-
-</head>
-
-
-<body>
-
-
-<header class="site-header">
-
-    <div class="header-container">
-
-        <a href="index.html" class="site-logo">
-            Digital Marketing Project
-        </a>
-
-        <nav id="primary-nav" class="primary-navigation"></nav>
-
-    </div>
-
-</header>
-
-
-
-<main>
-
-
-    <!-- LANDING HERO -->
-
-    <section class="campaign-hero">
-
-        <div class="campaign-hero-content">
-
-            <p class="eyebrow">
-                FEATURED CAMPAIGN
-            </p>
-
-            <h1>
-                Your Campaign Headline
-            </h1>
-
-            <p>
-                Add the main message from your display
-                advertisement here so the experience feels
-                consistent when someone clicks the ad.
-            </p>
-
-
-            <a href="#campaign-cta" class="campaign-button">
-
-                Take Action
-
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+        <title>
+            Sidetrack Skate Shop | Skate. Create. Repeat.
+        </title>
+        <link href="landing.css?v=5" rel="stylesheet"/>
+    </head>
+    <body>
+        <!-- NAVIGATION -->
+        <header class="navbar">
+            <a class="logo" href="landing.html">
+                <span>
+                    SIDETRACK
+                </span>
+                <small>
+                    SKATE SHOP
+                </small>
             </a>
-
-        </div>
-
-    </section>
-
-
-
-    <!-- BENEFITS -->
-
-    <section class="page-container">
-
-        <div class="section-heading">
-
-            <p class="section-label">
-                WHY CHOOSE US
-            </p>
-
+            <nav>
+                <a href="landing.html">
+                    Home
+                </a>
+                <a href="#shop">
+                    Shop
+                </a>
+                <a href="#about">
+                    About
+                </a>
+                <a href="https://sidetracketc.bigcartel.com/contact">
+                    Contact
+                </a>
+            </nav>
+            <div class="nav-actions">
+                <a class="nav-shop" href="#shop">
+                    SHOP NOW
+                </a>
+                <button aria-label="View shopping cart" class="cart-button" id="cart-button" type="button">
+                    🛒
+                    <span aria-live="polite" id="cart-count">
+                        0
+                    </span>
+                </button>
+            </div>
+        </header>
+        <main>
+            <!-- HERO SECTION -->
+            <section class="hero">
+                <div class="hero-text">
+                    <p class="eyebrow">
+                        WELCOME TO SIDETRACK SKATE SHOP
+                    </p>
+                    <h1>
+                        RIDE YOUR
+                        <span>
+                            STYLE!
+                        </span>
+                    </h1>
+                    <h2>
+                        Skateboards, Fingerboards,
+                        <br/>
+                        Clothing, Original Art &amp; More!
+                    </h2>
+                    <p>
+                        Find your style and express your creativity.
+                                From skateboard decks to unique clothing and
+                                original artwork, Sidetrack brings skate culture
+                                to life.
+                    </p>
+                    <a class="main-button" href="#shop">
+                        SHOP NOW →
+                    </a>
+                </div>
+                <!-- DINOSAUR ARTWORK -->
+                <div class="hero-image">
+                    <img alt="Sidetrack pink dinosaur holding a fingerboard" class="dinosaur-img" src="Pink Dinosaur Holding a Fingerboard.png"/>
+                </div>
+            </section>
+            <!-- CATEGORY SECTION -->
+            <!-- SHOP YOUR STYLE -->
+            <section class="categories" id="shop">
+                <h2>
+                    SHOP YOUR STYLE
+                </h2>
+                <p class="section-subtitle">
+                    Everything you need to skate, create, and repeat.
+                </p>
+                <div class="category-grid">
+                    <!-- SKATEBOARDS -->
+                    <a class="category-card" href="#deck">
+                        <img alt="Sidetrack skateboard deck" class="category-image" src="sidetrack-deck.png"/>
+                        <h3>
+                            SKATEBOARDS
+                        </h3>
+                        <p>
+                            Decks, wheels, trucks, and more.
+                        </p>
+                        <span>
+                            EXPLORE IN STORE →
+                        </span>
+                    </a>
+                    <!-- FINGERBOARDS -->
+                    <a class="category-card" href="#fingerboard">
+                        <img alt="Fingerboard" class="category-image" src="sidetrack-fingerboard.png"/>
+                        <h3>
+                            FINGERBOARDS
+                        </h3>
+                        <p>
+                            Small boards. Big creativity.
+                        </p>
+                        <span>
+                            CHECK AVAILABILITY →
+                        </span>
+                    </a>
+                    <!-- CLOTHING -->
+                    <a class="category-card" href="#shirt">
+                        <img alt="Sidetrack graphic T-shirt" class="category-image" src="sidetrack-shirt.png"/>
+                        <h3>
+                            CLOTHING
+                        </h3>
+                        <p>
+                            Streetwear inspired by skate culture.
+                        </p>
+                        <span>
+                            SHOP NOW →
+                        </span>
+                    </a>
+                    <!-- ORIGINAL ART -->
+                    <a class="category-card" href="#stickers">
+                        <img alt="Sidetrack original art and stickers" class="category-image" src="sidetrack-art.png"/>
+                        <h3>
+                            ORIGINAL ART
+                        </h3>
+                        <p>
+                            Creative designs and unique artwork.
+                        </p>
+                        <span>
+                            SHOP NOW →
+                        </span>
+                    </a>
+                </div>
+            </section>
+            <!-- FEATURED PRODUCTS -->
+            <section class="products" id="products">
+                <h2>
+                    FEATURED PRODUCTS
+                </h2>
+                <p class="section-subtitle">
+                    Explore our online favorites and in-store offerings.
+                </p>
+                <div class="product-grid">
+                    <!-- SKATEBOARD DECK -->
+                    <div class="product-card" id="deck">
+                        <div class="product-picture">
+                            <img alt="Sidetrack Skate Deck" src="sidetrack-deck.png"/>
+                        </div>
+                        <h3>
+                            Sidetrack Skate Deck
+                        </h3>
+                        <p>
+                            Custom skateboard deck
+                        </p>
+                        <div class="price availability">
+                            Available in-store
+                        </div>
+                        <a class="add-cart" href="https://sidetracketc.bigcartel.com/contact">
+                            ASK ABOUT DECKS
+                        </a>
+                    </div>
+                    <!-- FINGERBOARD -->
+                    <div class="product-card" id="fingerboard">
+                        <div class="product-picture">
+                            <img alt="Checker Fingerboard" src="sidetrack-fingerboard.png"/>
+                        </div>
+                        <h3>
+                            Fingerboard
+                        </h3>
+                        <p>
+                            Mini fingerboard
+                        </p>
+                        <div class="price availability">
+                            Ask for availability
+                        </div>
+                        <a class="add-cart" href="https://sidetracketc.bigcartel.com/contact">
+                            CONTACT SHOP
+                        </a>
+                    </div>
+                    <!-- SHIRT -->
+                    <div class="product-card" id="shirt">
+                        <div class="product-picture">
+                            <img alt="Sidetrack Shop Tee" src="sidetrack-shirt.png"/>
+                        </div>
+                        <h3>
+                            Sidetrack Shop Tee
+                        </h3>
+                        <p>
+                            Original skateboarding streetwear
+                        </p>
+                        <div class="price">
+                            $20.00
+                        </div>
+                        <button class="add-cart" data-price="20.00" data-product="Sidetrack Shop Tee" type="button">
+                            ADD TO CART
+                        </button>
+                    </div>
+                    <!-- ORIGINAL ART -->
+                    <div class="product-card" id="stickers">
+                        <div class="product-picture">
+                            <img alt="Random Sticker Packwork" src="sidetrack-art.png"/>
+                        </div>
+                        <h3>
+                            Random Sticker Pack
+                        </h3>
+                        <p>
+                            Random assortment of three stickers
+                        </p>
+                        <div class="price">
+                            $10.00
+                        </div>
+                        <button class="add-cart" data-price="10.00" data-product="Random Sticker Pack" type="button">
+                            ADD TO CART
+                        </button>
+                    </div>
+                </div>
+            </section>
+            <!-- ABOUT -->
+            <section class="about" id="about">
+                <div class="about-content">
+                    <h2>
+                        MORE THAN A SKATE SHOP
+                    </h2>
+                    <p>
+                        SIDETRACK brings together skateboarding, original art, clothing and creativity. Find something that reflects your style, whether you skate, collect fingerboards or simply enjoy skate culture.
+                    </p>
+                    <h3>
+                        SKATE. CREATE. REPEAT.
+                    </h3>
+                    <a class="main-button" href="https://sidetracketc.bigcartel.com/">
+                        SHOP ONLINE →
+                    </a>
+                </div>
+            </section>
+        </main>
+        <!-- FOOTER -->
+        <footer>
             <h2>
-                Campaign Benefits
+                SIDETRACK SKATE SHOP
             </h2>
-
-        </div>
-
-
-        <div class="benefit-grid">
-
-
-            <div class="benefit-card">
-
-                <h3>
-                    Benefit One
-                </h3>
-
-                <p>
-                    Explain one important benefit related
-                    to your campaign.
-                </p>
-
+            <p>
+                Support independent skate culture.
+            </p>
+            <div class="footer-links">
+                <a href="https://sidetracketc.bigcartel.com/">
+                    Official Store
+                </a>
+                <a href="https://sidetracketc.bigcartel.com/contact">
+                    Contact
+                </a>
+                <a href="index.html">
+                    Return to Portfolio
+                </a>
             </div>
-
-
-
-            <div class="benefit-card">
-
-                <h3>
-                    Benefit Two
-                </h3>
-
-                <p>
-                    Explain another reason a customer
-                    should respond to the campaign.
-                </p>
-
+            <p class="footer-note">
+                Student campaign demonstration. Purchases are completed on the official storefront.
+            </p>
+        </footer>
+        <!-- DEMONSTRATION CART -->
+        <dialog aria-labelledby="cart-heading" class="cart-dialog" id="cart-dialog">
+            <h2 id="cart-heading">
+                YOUR CART
+            </h2>
+            <div id="cart-items">
             </div>
-
-
-
-            <div class="benefit-card">
-
-                <h3>
-                    Benefit Three
-                </h3>
-
-                <p>
-                    Explain the final major value or
-                    customer benefit.
-                </p>
-
-            </div>
-
-
-        </div>
-
-    </section>
-
-
-
-    <!-- CTA -->
-
-    <section
-        id="campaign-cta"
-        class="campaign-cta"
-    >
-
-        <h2>
-            Ready to Get Started?
-        </h2>
-
-        <p>
-            Add a clear final message that encourages
-            visitors to complete the campaign goal.
-        </p>
-
-        <a href="#" class="campaign-button">
-            Get Started
-        </a>
-
-    </section>
-
-
-</main>
-
-
-
-<footer class="site-footer">
-
-    <div class="footer-container">
-
-        <p>
-            Digital Marketing Semester Project
-        </p>
-
-        <p>
-            © <span id="current-year"></span>
-        </p>
-
-    </div>
-
-</footer>
-
-
-<script src="js/navigation.js"></script>
-
-</body>
-
+            <p aria-live="polite" id="cart-total">
+                Total: $0.00
+            </p>
+            <p class="cart-note">
+                This is a demonstration cart. Items do not transfer to the official store. Visit the store to select your products and complete your purchase.
+            </p>
+            <a class="add-cart" href="https://sidetracketc.bigcartel.com/">
+                VISIT OFFICIAL STORE
+            </a>
+            <button class="close-cart" id="close-cart" type="button">
+                Continue browsing
+            </button>
+        </dialog>
+        <script defer="" src="landing.js">
+        </script>
+    </body>
 </html>
