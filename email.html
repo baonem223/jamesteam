@@ -1,25 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Email Marketing | Digital Marketing Project</title>
-
     <link rel="stylesheet" href="style.css">
+    <style>
 
+.email-page .content-card h2 { margin-top: 0; }
+.email-page .signup-section { display:grid; grid-template-columns:1fr 1fr; gap:0; border-radius:7px; overflow:hidden; border:1px solid #d5d9d2; margin-bottom:25px; }
+.email-page .signup-left { background:#ffe43b; color:#32123b; padding:36px; }
+.email-page .signup-left h1 { color:#a31364; font-size:clamp(2.3rem,5vw,4rem); line-height:1.05; }
+.email-page .signup-left h2 { color:#32123b; margin-top:0; }
+.email-page .small-heading,.email-page .card-label { font-size:.78rem; font-weight:bold; letter-spacing:1px; }
+.email-page .discount-box { background:#32123b; color:white; padding:24px; border-radius:6px; }
+.email-page .discount-box h3 { font-size:2.5rem; color:#ffe43b; }
+.email-page .signup-right { padding:32px; background:white; }
+.email-page .signup-right h2 { margin-top:0; }
+.email-page .form-group { margin-bottom:16px; }
+.email-page label { display:block; font-weight:bold; font-size:.9rem; margin-bottom:5px; }
+.email-page input:not([type=checkbox]),.email-page select { width:100%; padding:12px; border:1px solid #aab3a8; border-radius:4px; font:inherit; background:white; }
+.email-page .checkbox-group { display:flex; align-items:flex-start; gap:10px; margin:16px 0; }
+.email-page .checkbox-group input { margin-top:5px; }
+.email-page .signup-button,.email-page .email-button { display:inline-block; background:#a31364; color:white; padding:13px 20px; border:0; border-radius:5px; font:inherit; font-weight:bold; text-decoration:none; cursor:pointer; }
+.email-page .signup-button { width:100%; }
+.email-page .privacy-note,.email-page .demo-note { font-size:.85rem; color:#536057; }
+.email-page .privacy-note p { margin-bottom:8px; }
+.email-page .strategy-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; margin:20px 0; }
+.email-page .strategy-card { background:#f4f3ee; border:1px solid #d5d9d2; border-radius:6px; padding:22px; }
+.email-page .card-number { font-size:2rem; font-weight:bold; color:#657363; }
+.email-page .strategy-card h3 { margin-bottom:18px; color:#26352e; }
+.email-page .card-label { color:#536057; margin-bottom:8px; }
+.email-page .mailbox { max-width:740px; margin:24px auto; border:1px solid #d5d9d2; border-radius:8px; overflow:hidden; box-shadow:0 8px 25px #0000000d; }
+.email-page .mailbox-top { display:flex; gap:6px; align-items:center; background:#26352e; color:white; padding:14px 20px; }
+.email-page .mailbox-top p { margin:0 0 0 8px; }
+.email-page .mail-dot { width:9px; height:9px; border-radius:50%; background:#b9c5b6; }
+.email-page .mailbox-details { padding:18px 24px; background:#f4f3ee; }
+.email-page .mailbox-details p { margin-bottom:5px; font-size:.9rem; }
+.email-page .email-header { background:#ffe43b; text-align:center; padding:30px 20px; }
+.email-page .email-header h2 { color:#a31364; font-size:2.5rem; margin:0; }
+.email-page .email-header p { margin:0; font-weight:bold; }
+.email-page .email-message { padding:32px; background:#fffdf5; }
+.email-page .email-message h2 { color:#a31364; }
+.email-page .email-signature { margin-top:25px; }
+.email-page .email-footer { background:#32123b; color:white; text-align:center; padding:28px 20px; font-size:.9rem; }
+.email-page .email-footer h2 { color:#ff83c6; margin:0; }
+.email-page .email-footer a { color:white; }
+.email-page .footer-links { display:flex; flex-wrap:wrap; justify-content:center; gap:14px; margin:16px 0; }
+.email-page .landing-note { border-left:3px solid #657363; padding-left:16px; margin-top:25px; }
+.email-page section { scroll-margin-top:100px; }
+@media(max-width:760px) { .email-page .signup-section,.email-page .strategy-grid { grid-template-columns:1fr; } .email-page .signup-left,.email-page .signup-right,.email-page .email-message,.email-page .content-card { padding:20px; } .email-page h1 { font-size:2rem; } }
+    </style>
 </head>
-
-
 <body>
-
-
 <header class="site-header">
 
     <div class="header-container">
@@ -36,118 +69,203 @@
 
 
 
-<main class="page-container">
+<main class="page-container email-page">
+    <p class="section-label">DIGITAL MARKETING</p>
+    <h1>Email Marketing Campaign</h1>
+    <p>A permission-based strategy to build customer relationships and encourage repeat engagement with SIDETRACK Skate Shop.</p>
+    <section class="signup-section" id="signup">
 
+        <div class="signup-left">
 
-    <p class="section-label">
-        CUSTOMER ENGAGEMENT
-    </p>
-
-    <h1>
-        Email Marketing Campaign
-    </h1>
-
-    <p>
-        Our email marketing campaign was designed to
-        continue the customer relationship after initial
-        engagement and encourage future conversions.
-    </p>
-
-
-
-    <section class="content-card">
-
-        <h2>
-            Campaign Objective
-        </h2>
-
-        <p>
-            Explain what your email campaign is designed
-            to accomplish and how it supports the overall
-            marketing strategy.
-        </p>
-
-    </section>
-
-
-
-    <section class="content-card">
-
-        <h2>
-            Subject Line
-        </h2>
-
-        <div class="email-detail">
-
-            <strong>
-                Subject:
-            </strong>
-
-            <p>
-                Add your revised subject line here.
+            <p class="small-heading">
+                SIDETRACK SKATE SHOP
             </p>
 
-        </div>
+            <h1>
+                GET<br>
+                SIDETRACKED.
+            </h1>
 
-    </section>
-
-
-
-    <section class="content-card">
-
-        <h2>
-            Preview Text
-        </h2>
-
-        <div class="email-detail">
-
-            <strong>
-                Preview:
-            </strong>
+            <h2>
+                JOIN THE CREW.
+            </h2>
 
             <p>
-                Add the preview text customers would
-                see in their inbox.
+                Skateboarding is more than just a hobby.
+                It's a community, a culture, and a way
+                to express yourself.
             </p>
 
-        </div>
+            <p>
+                Join our email club for exclusive deals,
+                new product announcements, skateboarding
+                events, and updates from SIDETRACK.
+            </p>
 
-    </section>
+            <div class="discount-box">
 
-
-
-    <section class="content-card">
-
-        <h2>
-            Email Creative
-        </h2>
-
-
-        <div class="email-mockup">
-
-            <div class="email-mockup-header">
-
-                <strong>
-                    Brand Name
-                </strong>
-
-            </div>
-
-
-            <div class="email-mockup-body">
-
-                <h2>
-                    Main Email Headline
-                </h2>
+                <h3>15% OFF</h3>
 
                 <p>
-                    Add your revised email marketing
-                    message here.
+                    YOUR NEXT PURCHASE
                 </p>
 
-                <a href="#" class="button">
-                    Call to Action
-                </a>
+                <span>
+                    Sign up and confirm your email
+                    to receive your welcome offer.
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- SIGN-UP FORM -->
+
+        <div class="signup-right">
+
+            <h2>
+                JOIN OUR EMAIL LIST
+            </h2>
+
+            <p>
+                Be the first to hear about new
+                releases, special offers,
+                and upcoming events.
+            </p>
+
+            <!--
+              DEMO FORM:
+              Connect an email service before
+              collecting real subscribers.
+            -->
+
+            <p class="demo-note">Student campaign demonstration. The proposed discount is not redeemable; no information is collected or sent.</p>
+            <form id="signupForm">
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email Address (Required)
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="firstName">
+                        First Name (Optional)
+                    </label>
+
+                    <input
+                        type="text"
+                        id="firstName"
+                        name="firstName"
+                        placeholder="Your first name"
+                        autocomplete="given-name"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="interest">
+                        What interests you? (Optional)
+                    </label>
+
+                    <select id="interest" name="interest">
+
+                        <option value="">
+                            Select an interest
+                        </option>
+
+                        <option value="Skateboards">
+                            Skateboards
+                        </option>
+
+                        <option value="Fingerboards">
+                            Fingerboards
+                        </option>
+
+                        <option value="Clothing">
+                            Clothing
+                        </option>
+
+                        <option value="Original Art">
+                            Original Art
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="checkbox-group">
+
+                    <input
+                        type="checkbox"
+                        id="consent"
+                        required
+                    >
+
+                    <label for="consent">
+                        I agree to receive promotional
+                        emails from SIDETRACK.
+                        I understand that I can
+                        unsubscribe at any time.
+                        (Required)
+                    </label>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="signup-button">
+
+                    GET MY 15% OFF
+
+                </button>
+
+                <p id="formMessage" aria-live="polite"></p>
+
+            </form>
+
+
+            <div class="privacy-note">
+
+                <h4>NO SPAM. JUST SKATE.</h4>
+
+                <p>
+                    Expect approximately two emails per
+                    month featuring new products,
+                    exclusive discounts, and
+                    skateboarding community updates.
+                </p>
+
+                <p>
+                    We respect your privacy and will not
+                    sell your personal information.
+                    You can unsubscribe whenever you want.
+                </p>
+
+                <p>
+                    After signing up, you will need
+                    to confirm your email address
+                    through a double opt-in email
+                    before receiving marketing messages.
+                </p>
 
             </div>
 
@@ -156,50 +274,469 @@
     </section>
 
 
+    <!-- ================================= -->
+    <!-- STEP 2: LIST-BUILDING STRATEGY -->
+    <!-- ================================= -->
 
-    <section class="content-card">
+    <section class="content-card" id="strategy">
+    <div>
 
         <h2>
-            Audience Touchpoints
+            OUR LIST-BUILDING STRATEGY
         </h2>
 
         <p>
-            Explain when customers receive the email,
-            what stage of the customer journey they are
-            in, and how the email connects with your
-            display advertising and landing page.
+            THREE WAYS WE CONNECT WITH OUR CUSTOMERS
+        </p>
+    </div>
+
+
+    <section class="strategy-intro">
+
+        <p>
+            Our email marketing strategy focuses on
+            building relationships with customers
+            who are genuinely interested in
+            skateboarding and streetwear.
+        </p>
+
+        <p>
+            Rather than collecting email addresses
+            without permission, SIDETRACK will
+            encourage customers to voluntarily
+            subscribe by providing immediate
+            benefits and long-term value.
         </p>
 
     </section>
 
 
+    <!-- CUSTOMER GROUPS -->
 
-    <section class="content-card">
+    <section class="strategy-grid">
 
-        <h2>
-            Conversion Strategy
-        </h2>
 
-        <p>
-            Explain how your subject line, email copy,
-            visual design, and CTA work together to
-            encourage a conversion.
-        </p>
+        <!-- GROUP 1 -->
+
+        <article class="strategy-card">
+
+            <div class="card-number">
+                01
+            </div>
+
+            <h3>
+                IN-STORE CUSTOMERS
+            </h3>
+
+            <div class="card-label">
+                WHERE & HOW WE COLLECT EMAILS
+            </div>
+
+            <p>
+                Customers visiting Sidetrack Skate Shop
+                will be invited to join our email list
+                during checkout.
+            </p>
+
+            <p>
+                A QR code displayed near the register
+                will direct customers to our online
+                sign-up form.
+            </p>
+
+            <div class="card-label">
+                IMMEDIATE VALUE
+            </div>
+
+            <p>
+                Customers receive a 15% discount
+                code after confirming their email
+                address.
+            </p>
+
+            <div class="card-label">
+                LONG-TERM VALUE
+            </div>
+
+            <p>
+                Subscribers receive exclusive
+                promotions, new product announcements,
+                early access to merchandise,
+                and local skateboarding event updates.
+            </p>
+
+        </article>
+
+
+        <!-- GROUP 2 -->
+
+        <article class="strategy-card">
+
+            <div class="card-number">
+                02
+            </div>
+
+            <h3>
+                ONLINE SHOPPERS
+            </h3>
+
+            <div class="card-label">
+                WHERE & HOW WE COLLECT EMAILS
+            </div>
+
+            <p>
+                Visitors browsing the SIDETRACK
+                website will see an email sign-up form.
+            </p>
+
+            <p>
+                We will also promote the email club
+                through Instagram and other organic social media posts.
+            </p>
+
+            <div class="card-label">
+                IMMEDIATE VALUE
+            </div>
+
+            <p>
+                New subscribers receive a 15%
+                welcome discount after completing
+                email confirmation.
+            </p>
+
+            <div class="card-label">
+                LONG-TERM VALUE
+            </div>
+
+            <p>
+                Subscribers receive early access
+                to new product drops, exclusive
+                online promotions, and updates
+                about upcoming collections.
+            </p>
+
+        </article>
+
+
+        <!-- GROUP 3 -->
+
+        <article class="strategy-card">
+
+            <div class="card-number">
+                03
+            </div>
+
+            <h3>
+                LOCAL SKATE COMMUNITY
+            </h3>
+
+            <div class="card-label">
+                WHERE & HOW WE COLLECT EMAILS
+            </div>
+
+            <p>
+                SIDETRACK will promote its email
+                list at local skateboarding events,
+                skateparks, and community gatherings.
+            </p>
+
+            <p>
+                Event flyers and QR codes will
+                encourage participants to
+                voluntarily subscribe.
+            </p>
+
+            <div class="card-label">
+                IMMEDIATE VALUE
+            </div>
+
+            <p>
+                Subscribers receive a digital
+                guide to local skate spots and
+                access to exclusive event promotions
+                after confirming their email.
+            </p>
+
+            <div class="card-label">
+                LONG-TERM VALUE
+            </div>
+
+            <p>
+                Members receive invitations to
+                community events, skate sessions,
+                product releases, and special
+                collaborations with local skaters.
+            </p>
+
+        </article>
 
     </section>
 
 
+    <!-- ================================= -->
+    <!-- STEP 3: EMAIL PREVIEW -->
+    <!-- ================================= -->
+
+    </section>
+    <section class="content-card" id="email-preview">
+    <div>
+
+        <h2>
+            INSIDE THE INBOX
+        </h2>
+
+        <p>
+            A LOOK AT OUR EMAIL MARKETING CAMPAIGN
+        </p>
+    </div>
+
+
+    <section class="email-preview-section">
+
+        <p class="preview-description">
+
+            The following is an example promotional
+            email that SIDETRACK would send to
+            subscribers several months after they
+            joined our email list.
+
+        </p>
+
+
+        <!-- MAILBOX FRAME -->
+
+        <div class="mailbox">
+
+            <div class="mailbox-top">
+
+                <span class="mail-dot"></span>
+                <span class="mail-dot"></span>
+                <span class="mail-dot"></span>
+
+                <p>Inbox / SIDETRACK</p>
+
+            </div>
+
+
+            <!-- MAILBOX DETAILS -->
+
+            <div class="mailbox-details">
+
+                <p>
+                    <strong>From:</strong>
+                    SIDETRACK Skate Shop
+                </p>
+
+                <p>
+                    <strong>To:</strong>
+                    Subscriber
+                </p>
+
+                <p>
+                    <strong>Subject:</strong>
+                    Fresh Skate Gear Just Dropped
+                </p>
+                <p><strong>Preview:</strong> Explore skate-inspired gear, original art and more.</p>
+
+            </div>
+
+
+            <!-- EMAIL BODY -->
+
+            <div class="email-content">
+
+
+                <!-- EMAIL HEADER -->
+
+                <div class="email-header">
+
+                    <h2>
+                        SIDETRACK
+                    </h2>
+
+                    <p>
+                        SKATE. CREATE. REPEAT.
+                    </p>
+
+                </div>
+
+
+                <!-- EMAIL MESSAGE -->
+
+                <div class="email-message">
+
+                    <p>
+                        Hi [First Name],
+                    </p>
+
+                    <h2>
+                        SOMETHING NEW JUST ROLLED IN.
+                    </h2>
+
+                    <p>
+                        We've got something exciting
+                        to share with the SIDETRACK
+                        community!
+                    </p>
+
+                    <p>
+                        Explore our selection of
+                        skateboard designs,
+                        fingerboards, streetwear,
+                        and original artwork inspired
+                        by skateboarding culture.
+                    </p>
+
+                    <p>
+                        Whether you're looking to
+                        upgrade your setup or express
+                        your personal style, we've
+                        got something for you.
+                    </p>
+
+                    <p>
+                        Explore the shop and
+                        discover your next favorite
+                        piece.
+                    </p>
+
+
+                    <a
+                        href="landing.html"
+                        class="email-button">
+
+                        SHOP THE COLLECTION
+
+                    </a>
+
+
+                    <p class="email-signature">
+                        Keep pushing,<br>
+                        <strong>
+                            The SIDETRACK Team
+                        </strong>
+                    </p>
+
+                </div>
+
+
+                <!-- ================================= -->
+                <!-- BRANDED EMAIL FOOTER -->
+                <!-- ================================= -->
+
+                <div class="email-footer">
+
+                    <h2>
+                        SIDETRACK
+                    </h2>
+
+                    <p class="tagline">
+                        SKATE. CREATE. REPEAT.
+                    </p>
+
+
+                    <div class="social-links">
+
+                        <a href="https://www.instagram.com/sidetrack.etc/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            INSTAGRAM
+                        </a>
+
+                        
+
+                    </div>
+
+
+                    <p>
+                        SIDETRACK SKATE SHOP
+                    </p>
+
+                    <p>
+                        4626 Reliable St<br>
+                        Ames, IA 50014
+                    </p>
+
+                    <p>
+                        Customer Support:<br>
+                        <a href="https://sidetracketc.bigcartel.com/contact">Contact the shop</a><br>
+                        <a href="tel:+15156948073">(515) 694-8073</a>
+                    </p>
+
+
+                    <div class="footer-links">
+
+                        <a href="#demo-privacy">
+                            Privacy Policy
+                        </a>
+
+                        <a href="mailto:?subject=Check%20out%20SIDETRACK&amp;body=https%3A%2F%2Fsidetracketc.bigcartel.com%2F">
+                            Forward to a Friend
+                        </a>
+
+                        <a href="#demo-unsubscribe">
+                            Unsubscribe
+                        </a>
+
+                    </div>
+
+
+                    <p class="unsubscribe-note">
+
+                        You're receiving this email
+                        because you subscribed to
+                        SIDETRACK updates.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CTA DESTINATION -->
+
+        <div class="landing-note">
+
+            <h3>
+                EMAIL CALL-TO-ACTION DESTINATION
+            </h3>
+
+            <p>
+                The "Shop the Collection" button
+                directs subscribers to the
+                SIDETRACK product landing page,
+                where visitors can explore
+                skateboards, fingerboards,
+                clothing, and original art.
+            </p>
+
+            <p>
+                <strong>
+                    Landing Page:
+                </strong>
+                landing.html
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN WEBSITE FOOTER -->
+
+
+    <p class="demo-note" id="demo-privacy"><strong>Privacy policy demonstration:</strong> No personal information is stored or transmitted by this student website. A shop-approved privacy policy is required before launch.</p>
+    <p class="demo-note" id="demo-unsubscribe"><strong>Unsubscribe demonstration:</strong> No mailing list is connected. A live campaign must include a working subscriber-specific unsubscribe link.</p>
+    </section>
 </main>
-
-
-
 <footer class="site-footer">
 
     <div class="footer-container">
 
-        <p>
-            Digital Marketing Semester Project
-        </p>
+        <p>Digital Marketing Semester Project</p>
 
         <p>
             © <span id="current-year"></span>
@@ -212,6 +749,12 @@
 
 <script src="js/navigation.js"></script>
 
+<script>
+    document.getElementById('signupForm').addEventListener('submit', function (event) {
+        event.preventDefault();
+        document.getElementById('formMessage').textContent = 'Demo successful. In a live campaign, a confirmation email would be sent before the welcome discount. No data was collected.';
+        this.reset();
+    });
+</script>
 </body>
-
 </html>
