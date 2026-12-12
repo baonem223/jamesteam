@@ -2,23 +2,43 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
-
-    <title>Display Ads | Digital Marketing Project</title>
+    <title>Display Ad Campaign | Digital Marketing Project</title>
 
     <link rel="stylesheet" href="style.css">
+<style>
+.audit-page { --audit-green:#657363; --audit-ink:#26352e; --audit-gold:#a66b16; }
+.audit-page .content-card h2 { margin-top:0; }
+.audit-page .audit-kpis,.audit-page .audit-evidence { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:18px; margin:22px 0; }
+.audit-page .audit-kpi,.audit-page .audit-evidence figure { background:#f4f3ee; border:1px solid #d5d9d2; border-radius:6px; padding:18px; margin:0; }
+.audit-kpi strong { display:block; font-size:2.4rem; color:var(--audit-ink); line-height:1.2; }
+.audit-page .audit-note { font-size:.9rem; color:#536057; }
+.audit-page .audit-chart { margin:20px 0; }
+.audit-page .audit-chart h3 { margin:18px 0 8px; font-size:1rem; }
+.audit-bar-row { display:grid; grid-template-columns:70px minmax(0,1fr) 42px; align-items:center; gap:10px; margin:7px 0; font-size:.9rem; }
+.audit-track { background:#e7e9e3; border-radius:4px; overflow:hidden; height:15px; }
+.audit-fill { display:block; height:100%; background:var(--audit-green); }
+.audit-fill.mobile { background:var(--audit-gold); }
+.audit-table-wrap { overflow-x:auto; }
+.audit-table { width:100%; border-collapse:collapse; font-size:.92rem; }
+.audit-table th,.audit-table td { padding:12px 10px; border-bottom:1px solid #d5d9d2; text-align:left; white-space:nowrap; }
+.audit-table th { background:#e8ece5; color:#26352e; }
+.audit-good { color:#28623c; font-weight:700; } .audit-warn { color:#925b13; font-weight:700; } .audit-bad { color:#a12b2b; font-weight:700; }
+.audit-page .audit-evidence img { margin:0 0 8px; border:1px solid #d5d9d2; }
+.audit-page details { margin-top:18px; } .audit-page summary { cursor:pointer; font-weight:700; color:#26352e; padding:10px 0; }
+.audit-page .audit-finding { border-left:3px solid #657363; padding-left:16px; margin:20px 0; }
+.audit-page .audit-finding h3 { margin-bottom:6px; }
+.audit-page .audit-finding p { margin-bottom:0; }
+.audit-page .audit-priority { font-size:.8rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; }
+@media(max-width:600px){.audit-page .content-card{padding:18px;} .audit-page h1{font-size:2rem;}}
 
+.ad-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:24px;align-items:start;margin:24px 0}.ad-grid figure,.ad-banner{margin:0;background:#f4f3ee;border:1px solid #d5d9d2;padding:16px;border-radius:6px;text-align:center}.ad-grid img,.ad-banner img{display:block;max-width:100%;height:auto;margin:0 auto 12px}.ad-grid figcaption,.ad-banner figcaption{font-size:.9rem}.ad-grid .tall img{max-height:540px;width:auto}.ad-link{display:inline-block;background:#26352e;color:white!important;padding:12px 20px;border-radius:5px;text-decoration:none}.ad-chart .audit-bar-row{grid-template-columns:125px minmax(0,1fr) 75px}.ad-chart .audit-track{height:22px}.ad-grid a:focus-visible,.ad-link:focus-visible{outline:3px solid #a66b16;outline-offset:3px}
+</style>
 </head>
 
-
 <body>
-
 
 <header class="site-header">
 
@@ -36,230 +56,25 @@
 
 
 
-<main class="page-container">
-
-
-    <p class="section-label">
-        DIGITAL ADVERTISING
-    </p>
-
-    <h1>
-        Display Ad Campaign
-    </h1>
-
-    <p>
-        Our display advertising campaign was designed to
-        reach a specific target audience and encourage
-        customers to visit our campaign landing page.
-    </p>
-
-
-
-    <section class="content-card">
-
-        <h2>
-            Campaign Objective
-        </h2>
-
-        <p>
-            Explain the primary objective of your advertising
-            campaign and what action you wanted customers
-            to take after seeing the advertisements.
-        </p>
-
-    </section>
-
-
-
-    <section class="content-card">
-
-        <h2>
-            Target Audience
-        </h2>
-
-        <p>
-            Describe the demographic, geographic, behavioral,
-            or interest-based characteristics of your target
-            audience.
-        </p>
-
-    </section>
-
-
-
-    <section class="content-card">
-
-        <h2>
-            Hook & Message
-        </h2>
-
-        <p>
-            Explain the primary hook used to attract attention
-            and the message communicated in your display ads.
-        </p>
-
-    </section>
-
-
-
-    <section class="content-card">
-
-        <h2>
-            Display Ad Creative
-        </h2>
-
-        <div class="ad-grid">
-
-
-            <div class="ad-card">
-
-                <h3>
-                    300 × 250
-                </h3>
-
-                <!--
-                <img
-                    src="images/ads/300x250.jpg"
-                    alt="300 by 250 display advertisement">
-                -->
-
-            </div>
-
-
-
-            <div class="ad-card">
-
-                <h3>
-                    728 × 90
-                </h3>
-
-                <!--
-                <img
-                    src="images/ads/728x90.jpg"
-                    alt="728 by 90 banner advertisement">
-                -->
-
-            </div>
-
-
-
-            <div class="ad-card">
-
-                <h3>
-                    160 × 600
-                </h3>
-
-                <!--
-                <img
-                    src="images/ads/160x600.jpg"
-                    alt="160 by 600 display advertisement">
-                -->
-
-            </div>
-
-
-
-            <div class="ad-card">
-
-                <h3>
-                    300 × 600
-                </h3>
-
-                <!--
-                <img
-                    src="images/ads/300x600.jpg"
-                    alt="300 by 600 display advertisement">
-                -->
-
-            </div>
-
-
-        </div>
-
-    </section>
-
-
-
-    <section class="content-card">
-
-        <h2>
-            Financial Estimates
-        </h2>
-
-        <div class="metric-grid">
-
-
-            <div class="metric-card">
-
-                <span class="metric-label">
-                    Campaign Budget
-                </span>
-
-                <strong>
-                    $--
-                </strong>
-
-            </div>
-
-
-
-            <div class="metric-card">
-
-                <span class="metric-label">
-                    CPM
-                </span>
-
-                <strong>
-                    $--
-                </strong>
-
-            </div>
-
-
-
-            <div class="metric-card">
-
-                <span class="metric-label">
-                    Estimated CTR
-                </span>
-
-                <strong>
-                    --%
-                </strong>
-
-            </div>
-
-
-
-            <div class="metric-card">
-
-                <span class="metric-label">
-                    Conversion Rate
-                </span>
-
-                <strong>
-                    --%
-                </strong>
-
-            </div>
-
-
-        </div>
-
-    </section>
-
-
+<main class="page-container audit-page">
+<p class="section-label">DIGITAL ADVERTISING</p><h1>Display Ad Campaign</h1><p>A creative advertising strategy designed to introduce SIDETRACK Skate Shop to new audiences and encourage product discovery.</p>
+<section class="content-card"><h2>Campaign Overview</h2><p>This campaign promotes SIDETRACK's skateboards, fingerboards, clothing and original artwork. Its purpose is to increase brand awareness, attract potential customers and encourage visitors to explore the shop.</p><div class="audit-kpis"><div class="audit-kpi"><strong>4</strong>Display ad formats</div><div class="audit-kpi"><strong>$200</strong>Proposed monthly budget</div><div class="audit-kpi"><strong>16–34</strong>Intended audience age range</div></div><h3>Campaign Objectives</h3><ul><li>Increase brand recognition among skateboarding and creative communities.</li><li>Generate relevant website traffic and encourage product discovery.</li><li>Support online purchases and interest in the physical store.</li></ul></section>
+<section class="content-card"><h2>Target Audience</h2><div class="audit-kpis"><div class="audit-kpi"><h3>Demographics</h3><p>Teenagers and young adults ages 16–34.</p></div><div class="audit-kpi"><h3>Geographics</h3><p>United States, with emphasis on the local skate community for in-store offerings.</p></div><div class="audit-kpi"><h3>Interests</h3><p>Skateboarding, streetwear, alternative fashion, action sports and creative culture.</p></div><div class="audit-kpi"><h3>Behaviors</h3><p>Potential shoppers interested in skate equipment, accessories, clothing and original art.</p></div></div><p class="audit-note">For personalized paid targeting, focus on adults 18 and older; younger audiences are part of the broader intended audience, not a personalized targeting segment.</p></section>
+<section class="content-card"><h2>Creative Strategy &amp; Messaging</h2><p>The creative hook combines bright yellow backgrounds, bold pink typography and playful skateboarding illustrations to capture attention and express the shop's artistic, independent identity.</p><div class="audit-finding"><h3>Ad copy</h3><p>“SIDETRACK Skate Shop — skateboards, fingerboards, clothing, original art &amp; more!”</p></div><div class="audit-finding"><h3>Call to action</h3><p>“Shop now” encourages visitors to explore the campaign landing page. The compact leaderboard emphasizes the brand and CTA rather than listing every product category.</p></div></section>
+<section class="content-card"><h2>Display Ad Showcase</h2><p>Select any creative to view the supplied artwork at full size.</p>
+<figure class="ad-banner"><a href="images/ads/leaderboard.webp"><img src="images/ads/leaderboard.webp" alt="SIDETRACK leaderboard with illustrated skaters and Shop now button" width="728" height="90"></a><figcaption><strong>Leaderboard</strong> · 728 × 90</figcaption></figure>
+<div class="ad-grid"><figure class=""><a href="images/ads/medium-rectangle.webp"><img src="images/ads/medium-rectangle.webp" alt="Pink illustrated dinosaur and colorful product list" loading="lazy"></a><figcaption><strong>Medium rectangle</strong> · 300 × 250 intended format</figcaption></figure><figure class="tall"><a href="images/ads/half-page.webp"><img src="images/ads/half-page.webp" alt="Product list above illustrated skateboard decks" loading="lazy"></a><figcaption><strong>Half page</strong> · 300 × 600 intended format</figcaption></figure><figure class="tall"><a href="images/ads/wide-skyscraper.webp"><img src="images/ads/wide-skyscraper.webp" alt="Vertical product list and illustrated skater" loading="lazy"></a><figcaption><strong>Wide skyscraper</strong> · 160 × 600 intended format</figcaption></figure></div><p class="audit-note">The supplied artwork is displayed without stretching or cropping. Intended placement dimensions are listed; the wide skyscraper artwork requires a final size/layout check before ad trafficking.</p><div class="audit-finding"><h3>Artwork &amp; Creative Attribution</h3><p>All display advertisements were designed using SIDETRACK's original artwork sourced from its official Instagram account. No artificial intelligence (AI) was used in the creation of these advertisements.</p></div></section>
+<section class="content-card"><h2>Industry Benchmark Selection</h2><p>SIDETRACK is a specialty skate retailer rather than an apparel-only business. <a href="https://www.skatewarehouse.com/">Skate Warehouse</a>, <a href="https://www.tactics.com/">Tactics</a> and <a href="https://shop.ccs.com/">CCS</a> are relevant comparisons because of their skate equipment, clothing and accessory offerings. These larger retailers establish category relevance; their individual advertising metrics were not available for this forecast.</p><p>We use Sports &amp; Recreation display benchmarks from WordStream/LocaliQ (2026) for CTR and CPC, and a historical Sports &amp; Fitness display conversion benchmark reported by Haenlein, Libai and Muller (2023, Table 7) as a proxy for purchase conversion. The sources cover broader categories and different periods, and the newer study includes multiple ad formats and networks.</p></section>
+<section class="content-card"><h2>Projected Monthly Campaign Performance</h2><div class="audit-kpis"><div class="audit-kpi"><strong>26,991</strong>Estimated impressions</div><div class="audit-kpi"><strong>$8.21</strong>Projected online revenue</div><div class="audit-kpi"><strong>0.04×</strong>Projected ROAS</div></div><div class="audit-table-wrap" tabindex="0" role="region" aria-label="Financial forecast"><table class="audit-table"><thead><tr><th scope="col">Metric</th><th scope="col">Estimate</th><th scope="col">Basis</th></tr></thead><tbody><tr><th scope="row">Monthly budget</th><td>$200.00</td><td>Original campaign planning budget</td></tr><tr><th scope="row">CPM</th><td>$7.41</td><td>CPC × CTR × 1,000</td></tr><tr><th scope="row">CTR</th><td>0.19%</td><td>2026 Sports & Recreation</td></tr><tr><th scope="row">CPC</th><td>$3.90</td><td>2026 Sports & Recreation</td></tr><tr><th scope="row">CVR</th><td>0.80%</td><td>Historical Sports & Fitness proxy</td></tr><tr><th scope="row">AOV</th><td>$20.00</td><td>Illustrative online order mix</td></tr><tr><th scope="row">Impressions</th><td>26,991</td><td>Budget ÷ CPM × 1,000</td></tr><tr><th scope="row">Clicks</th><td>51.28</td><td>Budget ÷ CPC</td></tr><tr><th scope="row">Expected orders</th><td>0.41</td><td>Clicks × CVR</td></tr><tr><th scope="row">Revenue</th><td>$8.21</td><td>Expected orders × AOV</td></tr><tr><th scope="row">ROAS</th><td>0.04×</td><td>Revenue ÷ budget</td></tr></tbody></table></div><p class="audit-note">Calculations use unrounded intermediate values. Fractional orders represent an expected average, not a literal partial purchase. CPM is implied, not independently measured.</p><h3>Average Order Value</h3><p>Based on the audited online prices, an illustrative mix of a $10 sticker pack, a $20 shop tee and a $30 combined order gives an average of $20 if all three baskets are equally likely. Actual order data is unavailable. In-store skateboard purchases are excluded.</p><h3>Advertising Spend vs. Projected Revenue</h3><div class="ad-chart"><div class="audit-bar-row"><span>Ad spend</span><div class="audit-track"><span class="audit-fill" style="width:100%"></span></div><strong>$200.00</strong></div><div class="audit-bar-row"><span>Revenue</span><div class="audit-track"><span class="audit-fill mobile" style="width:4.10256%"></span></div><strong>$8.21</strong></div></div></section>
+<section class="content-card"><h2>Campaign Evaluation &amp; Recommendations</h2><p>The baseline forecast suggests that immediate online sales would not recover advertising spend. Display advertising may nevertheless support awareness, later purchases and physical store visits; these outcomes are not included in the forecast. Revenue is not profit, and no actual campaign results are claimed.</p><div class="audit-finding"><h3>Align advertising with product availability</h3><p>Clearly distinguish online apparel and stickers from in-store skateboards and other merchandise. Consider the digital showroom recommended in our <a href="ux-audit.html">UI/UX audit</a>.</p></div><div class="audit-finding"><h3>Improve landing page conversion</h3><p>Use clear product information, visible calls to action and fast mobile loading to reduce friction after an ad click.</p></div><div class="audit-finding"><h3>Measure and refine</h3><p>Track impressions, clicks, purchases and revenue using campaign-tagged links and conversion tracking. Review actual performance before increasing spend.</p></div></section>
+<section class="content-card"><h2>Campaign Landing Page</h2><p>The dedicated landing page should carry the creative identity of the advertisements into the shopping experience and direct visitors toward available products or in-store inquiries.</p><a class="ad-link" href="landing.html">View Campaign Landing Page</a></section>
+<section class="content-card"><h2>References &amp; Limitations</h2><ul><li><a href="https://www.wordstream.com/blog/display-video-ads-benchmarks">WordStream / LocaliQ (2026), Display &amp; Video Ads Benchmarks</a> — Sports &amp; Recreation CTR and CPC.</li><li><a href="https://www.eitanmuller.com/_files/ugd/f27578_1785c6bbac28464b9e153ed14cb0443d.pdf#page=14">Haenlein, Libai &amp; Muller (2023), International Journal of Research in Marketing, 40, 342–361, Table 7</a> — historical Sports &amp; Fitness display conversion rate (citing Bond, 2022). Conversion definitions may differ from purchases.</li><li><a href="https://sidetracketc.bigcartel.com/">SIDETRACK online store</a> — product prices documented in the website audit.</li><li>Original campaign assignment and team-supplied creatives — audience, messaging, budget and artwork attribution.</li></ul><p class="audit-note">All projections are illustrative. Skate-shop-specific campaign data, actual order mix, and measured purchase conversion rates are unavailable.</p></section>
 </main>
-
-
-
 <footer class="site-footer">
 
     <div class="footer-container">
 
-        <p>
-            Digital Marketing Semester Project
-        </p>
+        <p>Digital Marketing Semester Project</p>
 
         <p>
             © <span id="current-year"></span>
@@ -273,5 +88,4 @@
 <script src="js/navigation.js"></script>
 
 </body>
-
 </html>
