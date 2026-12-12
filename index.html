@@ -1,20 +1,32 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="A comprehensive digital marketing strategy and portfolio developed for SIDETRACK Skate Shop in Ames, Iowa.">
 
-    <title>Digital Marketing Semester Project</title>
-
+    <title>SIDETRACK | Digital Marketing Portfolio</title>
 
     <style>
 
         /* ================================
-           RESET
+           GLOBAL STYLES
         ================================= */
+
+        :root {
+            --dark-green: #26352e;
+            --muted-green: #657363;
+            --light-green: #dde2d8;
+            --cream: #f4f3ee;
+            --white: #ffffff;
+            --text: #282d29;
+            --secondary-text: #59615c;
+            --border: #d4d9d1;
+        }
 
         * {
             margin: 0;
@@ -28,19 +40,45 @@
 
         body {
             font-family: Arial, Helvetica, sans-serif;
-            background-color: #f4f3ee;
-            color: #282d29;
+            background-color: var(--cream);
+            color: var(--text);
             line-height: 1.6;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        a {
+            transition: background-color 0.2s ease,
+                        color 0.2s ease,
+                        border-color 0.2s ease,
+                        transform 0.2s ease,
+                        box-shadow 0.2s ease;
+        }
+
+        a:focus-visible {
+            outline: 3px solid #899486;
+            outline-offset: 5px;
+        }
+
+        section {
+            padding: 65px 5%;
+        }
+
+        section[id] {
+            scroll-margin-top: 25px;
         }
 
 
         /* ================================
-           HEADER
+           HEADER & NAVIGATION
         ================================= */
 
         header {
-            background-color: white;
-            border-bottom: 1px solid #d5d9d2;
+            background-color: var(--white);
+            border-bottom: 1px solid var(--border);
         }
 
         .header-container {
@@ -58,22 +96,16 @@
         }
 
         .logo {
-            color: #26352e;
-
+            color: var(--dark-green);
             font-size: 1.25rem;
             font-weight: bold;
-
             text-decoration: none;
         }
-
-
-        /* ================================
-           NAVIGATION
-        ================================= */
 
         nav ul {
             display: flex;
             flex-wrap: wrap;
+            align-items: center;
 
             gap: 5px;
 
@@ -89,20 +121,20 @@
 
             font-size: 0.8rem;
             font-weight: bold;
-
             text-decoration: none;
 
             border-radius: 4px;
         }
 
-        nav a:hover {
-            background-color: #657363;
-            color: white;
+        nav a:hover,
+        nav a[aria-current="page"] {
+            background-color: var(--muted-green);
+            color: var(--white);
         }
 
 
         /* ================================
-           HERO
+           HERO SECTION
         ================================= */
 
         .hero {
@@ -111,78 +143,110 @@
             display: flex;
             align-items: center;
 
-            background-color: #26352e;
-
-            color: white;
+            background-color: var(--dark-green);
+            color: var(--white);
         }
 
         .hero-content {
-            width: 90%;
+            width: 100%;
             max-width: 1150px;
 
             margin: auto;
         }
 
         .label {
-            margin-bottom: 10px;
+            margin-bottom: 12px;
 
-            color: #b9c5b6;
+            color: #53664f;
 
             font-size: 0.75rem;
             font-weight: bold;
-
             letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .hero .label {
+            color: #b9c5b6;
         }
 
         .hero h1 {
-            max-width: 850px;
+            max-width: 1000px;
 
-            margin-bottom: 20px;
+            margin-bottom: 18px;
 
-            font-size: clamp(3rem, 7vw, 5rem);
-
-            line-height: 1;
+            font-size: clamp(2.6rem, 6vw, 4.8rem);
+            line-height: 1.1;
         }
 
-        .hero p {
-            max-width: 650px;
+        .hero-subtitle {
+            margin-bottom: 20px;
+
+            color: #dce2d8;
+
+            font-size: clamp(1.2rem, 3vw, 1.8rem);
+            font-weight: normal;
+        }
+
+        .hero-description {
+            max-width: 700px;
 
             color: #e1e6df;
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
 
-            font-size: 1.1rem;
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+
+            gap: 15px;
+            margin-top: 30px;
         }
 
         .hero-button {
-            display: inline-block;
-
-            margin-top: 28px;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
 
             padding: 12px 24px;
 
-            background-color: white;
-
-            color: #26352e;
-
-            font-weight: bold;
-
-            text-decoration: none;
-
+            border: 1px solid var(--white);
             border-radius: 4px;
+
+            font-size: 0.95rem;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .hero-button.primary {
+            background-color: var(--white);
+            color: var(--dark-green);
+        }
+
+        .hero-button.primary:hover {
+            background-color: var(--light-green);
+            border-color: var(--light-green);
+        }
+
+        .hero-button.secondary {
+            background-color: transparent;
+            color: var(--white);
+        }
+
+        .hero-button.secondary:hover {
+            background-color: var(--white);
+            color: var(--dark-green);
         }
 
 
         /* ================================
-           GENERAL SECTION
+           SECTION HEADINGS
         ================================= */
-
-        section {
-            padding: 80px 5%;
-        }
 
         .section-heading {
             max-width: 750px;
 
-            margin: 0 auto 45px;
+            margin: 0 auto 35px;
 
             text-align: center;
         }
@@ -190,13 +254,154 @@
         .section-heading h2 {
             margin-bottom: 12px;
 
-            color: #26352e;
-
-            font-size: 2.5rem;
+            color: var(--dark-green);
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
         }
 
-        .section-heading p {
-            color: #5e6761;
+        .section-heading p:not(.label) {
+            color: var(--secondary-text);
+        }
+
+
+        /* ================================
+           EXECUTIVE SUMMARY
+        ================================= */
+
+        .executive-section {
+            background-color: var(--light-green);
+        }
+
+        .executive-container {
+            max-width: 1150px;
+
+            margin: auto;
+
+            display: grid;
+            grid-template-columns: 0.7fr 1.5fr;
+
+            gap: 60px;
+            align-items: start;
+        }
+
+        .executive-title h2 {
+            color: var(--dark-green);
+
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            line-height: 1.2;
+        }
+
+        .executive-text p {
+            margin-bottom: 18px;
+            line-height: 1.8;
+        }
+
+        .executive-text p:last-child {
+            margin-bottom: 0;
+        }
+
+
+        /* ================================
+           PROJECT NAVIGATION
+        ================================= */
+
+        .projects {
+            background-color: var(--cream);
+        }
+
+        .project-grid {
+            max-width: 1150px;
+
+            margin: auto;
+
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+
+            gap: 22px;
+        }
+
+        .project-card {
+            min-height: 210px;
+
+            display: flex;
+            flex-direction: column;
+
+            padding: 28px;
+
+            background-color: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 7px;
+
+            color: var(--dark-green);
+            text-decoration: none;
+        }
+
+        .project-card:hover {
+            border-color: var(--muted-green);
+
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(38, 53, 46, 0.07);
+        }
+
+        .project-card-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            margin-bottom: 18px;
+        }
+
+        .project-number {
+            color: #657363;
+
+            font-size: 0.8rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .project-icon {
+            width: 24px;
+            height: 24px;
+
+            color: var(--muted-green);
+        }
+
+        .project-icon svg {
+            width: 100%;
+            height: 100%;
+
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 1.6;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .project-card h3 {
+            margin-bottom: 8px;
+
+            font-size: 1.2rem;
+        }
+
+        .project-card p {
+            margin-bottom: 20px;
+
+            color: var(--secondary-text);
+            font-size: 0.95rem;
+        }
+
+        .project-link {
+            display: inline-block;
+
+            margin-top: auto;
+
+            color: #53664f;
+
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+
+        .project-card:hover .project-link {
+            color: var(--dark-green);
         }
 
 
@@ -205,43 +410,42 @@
         ================================= */
 
         .team-section {
-            background-color: white;
+            background-color: var(--white);
         }
 
         .team-grid {
             width: 100%;
-            max-width: 1200px;
+            max-width: 1150px;
 
             margin: auto;
 
             display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
 
-            grid-template-columns: repeat(3, 1fr);
-
-            gap: 30px;
+            gap: 25px;
         }
 
         .team-card {
-            background-color: #f4f3ee;
+            background-color: var(--cream);
 
-            border: 1px solid #d4d9d1;
-
+            border: 1px solid var(--border);
             border-radius: 8px;
 
             overflow: hidden;
 
-            transition: 0.2s ease;
+            transition: transform 0.2s ease,
+                        box-shadow 0.2s ease;
         }
 
         .team-card:hover {
-            transform: translateY(-5px);
+            transform: translateY(-4px);
 
-            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.07);
         }
 
 
         /* ================================
-           TEAM IMAGES
+           TEAM PHOTOS
         ================================= */
 
         .team-photo-container {
@@ -257,15 +461,13 @@
             width: 100%;
             height: 100%;
 
-            display: block;
-
             object-fit: cover;
             object-position: center;
         }
 
 
         /* ================================
-           TEAM TEXT
+           TEAM INFORMATION
         ================================= */
 
         .team-info {
@@ -275,118 +477,22 @@
         .team-info h3 {
             margin-bottom: 5px;
 
-            color: #26352e;
-
+            color: var(--dark-green);
             font-size: 1.4rem;
         }
 
         .team-role {
             margin-bottom: 15px;
 
-            color: #687765;
-
-            font-weight: bold;
+            color: #53664f;
 
             font-size: 0.9rem;
+            font-weight: bold;
         }
 
         .team-description {
             color: #4e5751;
-
             font-size: 0.95rem;
-        }
-
-
-        /* ================================
-           EXECUTIVE SUMMARY
-        ================================= */
-
-        .executive-section {
-            background-color: #dde2d8;
-        }
-
-        .executive-container {
-            max-width: 1100px;
-
-            margin: auto;
-
-            display: grid;
-
-            grid-template-columns: 0.7fr 1.5fr;
-
-            gap: 70px;
-        }
-
-        .executive-title h2 {
-            color: #26352e;
-
-            font-size: 2.5rem;
-        }
-
-        .executive-text p {
-            margin-bottom: 18px;
-        }
-
-
-        /* ================================
-           PROJECTS
-        ================================= */
-
-        .projects {
-            background-color: #f4f3ee;
-        }
-
-        .project-grid {
-            max-width: 1150px;
-
-            margin: auto;
-
-            display: grid;
-
-            grid-template-columns: repeat(2, 1fr);
-
-            gap: 25px;
-        }
-
-        .project-card {
-            min-height: 190px;
-
-            padding: 30px;
-
-            background-color: white;
-
-            border: 1px solid #d4d8d1;
-
-            border-radius: 7px;
-
-            color: #26352e;
-
-            text-decoration: none;
-        }
-
-        .project-card:hover {
-            border-color: #657363;
-
-            transform: translateY(-4px);
-        }
-
-        .project-number {
-            display: block;
-
-            margin-bottom: 25px;
-
-            color: #899486;
-
-            font-size: 0.8rem;
-            font-weight: bold;
-        }
-
-        .project-card h3 {
-            margin-bottom: 10px;
-        }
-
-        .project-card p {
-            color: #59615c;
         }
 
 
@@ -395,26 +501,63 @@
         ================================= */
 
         footer {
-            padding: 30px;
+            padding: 35px 5%;
 
-            background-color: #26352e;
-
-            color: white;
+            background-color: var(--dark-green);
+            color: var(--white);
 
             text-align: center;
         }
 
+        .footer-title {
+            margin-bottom: 6px;
+
+            font-size: 1rem;
+            font-weight: bold;
+        }
+
+        .footer-description {
+            color: #dce2d8;
+            font-size: 0.85rem;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+
+            gap: 20px;
+            margin: 18px 0;
+        }
+
+        .footer-links a {
+            color: var(--white);
+
+            font-size: 0.85rem;
+            text-decoration: none;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+
+        .copyright {
+            color: #b9c5b6;
+            font-size: 0.8rem;
+        }
+
 
         /* ================================
-           TABLET
+           TABLET RESPONSIVENESS
         ================================= */
 
-        @media screen and (max-width: 900px) {
+        @media screen and (max-width: 1000px) {
 
             .header-container {
                 flex-direction: column;
 
-                padding: 20px 0;
+                gap: 12px;
+                padding: 18px 0;
             }
 
             nav ul {
@@ -422,38 +565,109 @@
             }
 
             .team-grid {
-                grid-template-columns: repeat(2, 1fr);
+                grid-template-columns: repeat(2, minmax(0, 1fr));
             }
 
             .executive-container {
                 grid-template-columns: 1fr;
+
+                gap: 25px;
             }
 
         }
 
 
         /* ================================
-           MOBILE
+           MOBILE RESPONSIVENESS
         ================================= */
 
         @media screen and (max-width: 650px) {
 
+            section {
+                padding: 45px 5%;
+            }
+
+            .header-container {
+                width: 94%;
+            }
+
+            .logo {
+                font-size: 1.1rem;
+            }
+
             nav ul {
-                flex-direction: column;
+                flex-direction: row;
+                justify-content: center;
 
-                text-align: center;
+                gap: 3px;
             }
 
-            .team-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .project-grid {
-                grid-template-columns: 1fr;
+            nav a {
+                padding: 8px 9px;
+                font-size: 0.75rem;
             }
 
             .hero {
                 min-height: 400px;
+            }
+
+            .hero h1 {
+                font-size: 2.6rem;
+            }
+
+            .hero-description {
+                font-size: 0.95rem;
+            }
+
+            .hero-actions {
+                gap: 10px;
+            }
+
+            .hero-button {
+                padding: 12px 16px;
+                font-size: 0.85rem;
+            }
+
+            .team-grid,
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .team-photo-container {
+                height: 340px;
+            }
+
+            .project-card {
+                min-height: 190px;
+                padding: 24px;
+            }
+
+            .section-heading {
+                margin-bottom: 25px;
+            }
+
+        }
+
+
+        /* ================================
+           REDUCED MOTION ACCESSIBILITY
+        ================================= */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                transition: none !important;
+            }
+
+            .project-card:hover,
+            .team-card:hover {
+                transform: none;
             }
 
         }
@@ -463,602 +677,795 @@
 </head>
 
 
-
 <body>
 
 
-<!-- =================================
-     HEADER
-================================= -->
+    <!-- ================================
+         HEADER & NAVIGATION
+    ================================= -->
 
-<header>
+    <header>
 
-    <div class="header-container">
+        <div class="header-container">
 
-        <a class="logo" href="index.html">
-            Digital Marketing Project
-        </a>
+            <a class="logo" href="index.html">
+                Digital Marketing Project
+            </a>
+
+            <nav aria-label="Main navigation">
+
+                <ul>
+
+                    <li>
+                        <a href="index.html" aria-current="page">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="technical-audit.html">
+                            Technical Audit
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="ux-audit.html">
+                            UI/UX Audit
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="seo-audit.html">
+                            SEO Audit
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="display-ads.html">
+                            Display Ads
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="landing.html">
+                            Landing Page
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="email.html">
+                            Email Marketing
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
 
 
-        <nav>
+    <main>
 
-            <ul>
 
-                <li>
-                    <a href="index.html">
-                        Home
+        <!-- ================================
+             HERO SECTION
+        ================================= -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="label">
+                    Digital Marketing &bull; Fall 2026
+                </p>
+
+                <h1>
+                    SIDETRACK Skate Shop
+                </h1>
+
+                <h2 class="hero-subtitle">
+                    Digital Marketing Strategy &amp; Portfolio
+                </h2>
+
+                <p class="hero-description">
+                    A comprehensive digital marketing strategy
+                    designed to strengthen SIDETRACK's online
+                    presence, improve the customer experience,
+                    and support the growth of an independent
+                    skate shop in Ames, Iowa.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#projects"
+                       class="hero-button primary">
+                        Explore Our Work &rarr;
                     </a>
-                </li>
 
-                <li>
-                    <a href="technical-audit.html">
+                    <a href="#team"
+                       class="hero-button secondary">
+                        Meet Our Team
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================
+             EXECUTIVE SUMMARY
+        ================================= -->
+
+        <section id="overview" class="executive-section">
+
+            <div class="executive-container">
+
+                <div class="executive-title">
+
+                    <p class="label">
+                        Project Overview
+                    </p>
+
+                    <h2>
+                        Executive Summary
+                    </h2>
+
+                </div>
+
+                <div class="executive-text">
+
+                    <p>
+                        Throughout the semester, our team developed
+                        a comprehensive digital marketing strategy
+                        for SIDETRACK Skate Shop, an independent
+                        skateboarding retailer located in Ames, Iowa.
+                        The primary objective of this project was to
+                        strengthen SIDETRACK's online presence,
+                        improve the digital customer experience,
+                        increase brand awareness, and identify
+                        opportunities to support both online and
+                        in-store sales.
+                    </p>
+
+                    <p>
+                        Our initial website audit evaluated three
+                        key areas: technical performance, user
+                        interface and user experience (UI/UX),
+                        and search engine optimization (SEO).
+                        Although SIDETRACK demonstrated strong
+                        website security header coverage and
+                        generally favorable desktop performance,
+                        our analysis identified opportunities to
+                        improve mobile loading speeds, visual
+                        accessibility, product presentation, and
+                        navigation. We also found that the website
+                        lacked a clear introduction to the business
+                        and had limited search visibility for
+                        non-branded keywords. Additionally, the
+                        absence of online skateboard listings
+                        created a disconnect between the physical
+                        store's offerings and its digital storefront.
+                    </p>
+
+                    <p>
+                        To address these challenges, we developed
+                        recommendations focused on improving mobile
+                        performance, strengthening website messaging,
+                        expanding product visibility, and optimizing
+                        content for relevant search terms. Our team
+                        also designed four display advertisements
+                        incorporating SIDETRACK's original artwork
+                        to reflect its distinctive brand identity
+                        and connection to skateboarding culture.
+                        Industry benchmarks and projected campaign
+                        performance were incorporated to evaluate
+                        the potential effectiveness of the
+                        advertising strategy.
+                    </p>
+
+                    <p>
+                        A dedicated campaign landing page was
+                        developed to maintain visual consistency
+                        with the advertisements, encourage product
+                        discovery, and direct visitors toward online
+                        purchases or in-store inquiries based on
+                        product availability. Furthermore, our email
+                        marketing strategy focused on permission-based
+                        list building, customer engagement, and
+                        long-term customer relationships.
+                    </p>
+
+                    <p>
+                        Collectively, these initiatives provide
+                        SIDETRACK with an integrated digital marketing
+                        strategy that balances its independent brand
+                        identity with practical, data-informed business
+                        recommendations. By improving its digital
+                        storefront, increasing discoverability, and
+                        developing stronger customer touchpoints,
+                        SIDETRACK has the opportunity to expand its
+                        reach while maintaining its connection to
+                        the local skateboarding community.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================
+             PROJECT NAVIGATION
+        ================================= -->
+
+        <section id="projects" class="projects">
+
+            <div class="section-heading">
+
+                <p class="label">
+                    Our Work
+                </p>
+
+                <h2>
+                    Explore the Project
+                </h2>
+
+                <p>
+                    Explore the six components of our integrated
+                    digital marketing strategy for SIDETRACK
+                    Skate Shop.
+                </p>
+
+            </div>
+
+
+            <div class="project-grid">
+
+
+                <!-- TECHNICAL AUDIT -->
+
+                <a href="technical-audit.html"
+                   class="project-card">
+
+                    <div class="project-card-top">
+
+                        <span class="project-number">
+                            01
+                        </span>
+
+                        <span class="project-icon"
+                              aria-hidden="true">
+
+                            <svg viewBox="0 0 24 24">
+                                <path d="M4.9 19a9 9 0 1 1 14.2 0"/>
+                                <path d="m12 13 4-4"/>
+                                <circle cx="12" cy="13" r="1.5"/>
+                                <path d="M5 19h14"/>
+                            </svg>
+
+                        </span>
+
+                    </div>
+
+                    <h3>
                         Technical Audit
-                    </a>
-                </li>
+                    </h3>
 
-                <li>
-                    <a href="ux-audit.html">
+                    <p>
+                        Website performance, mobile loading speeds,
+                        security, and technical recommendations.
+                    </p>
+
+                    <span class="project-link">
+                        View Project &rarr;
+                    </span>
+
+                </a>
+
+
+                <!-- UI/UX AUDIT -->
+
+                <a href="ux-audit.html"
+                   class="project-card">
+
+                    <div class="project-card-top">
+
+                        <span class="project-number">
+                            02
+                        </span>
+
+                        <span class="project-icon"
+                              aria-hidden="true">
+
+                            <svg viewBox="0 0 24 24">
+                                <rect x="3" y="3"
+                                      width="18" height="18" rx="2"/>
+                                <path d="M3 9h18"/>
+                                <path d="M9 9v12"/>
+                            </svg>
+
+                        </span>
+
+                    </div>
+
+                    <h3>
                         UI/UX Audit
-                    </a>
-                </li>
+                    </h3>
 
-                <li>
-                    <a href="seo-audit.html">
+                    <p>
+                        Customer experience, visual hierarchy,
+                        accessibility, navigation, and product
+                        presentation.
+                    </p>
+
+                    <span class="project-link">
+                        View Project &rarr;
+                    </span>
+
+                </a>
+
+
+                <!-- SEO AUDIT -->
+
+                <a href="seo-audit.html"
+                   class="project-card">
+
+                    <div class="project-card-top">
+
+                        <span class="project-number">
+                            03
+                        </span>
+
+                        <span class="project-icon"
+                              aria-hidden="true">
+
+                            <svg viewBox="0 0 24 24">
+                                <circle cx="10.5" cy="10.5" r="6.5"/>
+                                <path d="m16 16 5 5"/>
+                            </svg>
+
+                        </span>
+
+                    </div>
+
+                    <h3>
                         SEO Audit
-                    </a>
-                </li>
+                    </h3>
 
-                <li>
-                    <a href="display-ads.html">
-                        Display Ads
-                    </a>
-                </li>
+                    <p>
+                        Search visibility, keyword opportunities,
+                        on-page optimization, and recommendations
+                        for improving organic discoverability.
+                    </p>
 
-                <li>
-                    <a href="landing.html">
-                        Landing Page
-                    </a>
-                </li>
+                    <span class="project-link">
+                        View Project &rarr;
+                    </span>
 
-                <li>
-                    <a href="email.html">
+                </a>
+
+
+                <!-- DISPLAY ADVERTISING -->
+
+                <a href="display-ads.html"
+                   class="project-card">
+
+                    <div class="project-card-top">
+
+                        <span class="project-number">
+                            04
+                        </span>
+
+                        <span class="project-icon"
+                              aria-hidden="true">
+
+                            <svg viewBox="0 0 24 24">
+                                <path d="M3 10v4l13 5V5L3 10z"/>
+                                <path d="m6 15 2 6h4l-2-5"/>
+                                <path d="M19 9l2-2"/>
+                                <path d="M19 12h3"/>
+                                <path d="m19 15 2 2"/>
+                            </svg>
+
+                        </span>
+
+                    </div>
+
+                    <h3>
+                        Display Advertising
+                    </h3>
+
+                    <p>
+                        Four display advertisement designs,
+                        audience targeting, industry benchmarks,
+                        and projected campaign performance.
+                    </p>
+
+                    <span class="project-link">
+                        View Project &rarr;
+                    </span>
+
+                </a>
+
+
+                <!-- CAMPAIGN LANDING PAGE -->
+
+                <a href="landing.html"
+                   class="project-card">
+
+                    <div class="project-card-top">
+
+                        <span class="project-number">
+                            05
+                        </span>
+
+                        <span class="project-icon"
+                              aria-hidden="true">
+
+                            <svg viewBox="0 0 24 24">
+                                <path d="m4 4 7 17 2-8 8-2L4 4z"/>
+                                <path d="m13 13 6 6"/>
+                            </svg>
+
+                        </span>
+
+                    </div>
+
+                    <h3>
+                        Campaign Landing Page
+                    </h3>
+
+                    <p>
+                        A branded, conversion-focused landing
+                        page connecting the display advertising
+                        campaign to SIDETRACK's storefront.
+                    </p>
+
+                    <span class="project-link">
+                        View Project &rarr;
+                    </span>
+
+                </a>
+
+
+                <!-- EMAIL MARKETING -->
+
+                <a href="email.html"
+                   class="project-card">
+
+                    <div class="project-card-top">
+
+                        <span class="project-number">
+                            06
+                        </span>
+
+                        <span class="project-icon"
+                              aria-hidden="true">
+
+                            <svg viewBox="0 0 24 24">
+                                <rect x="3" y="5"
+                                      width="18" height="14" rx="2"/>
+                                <path d="m3 7 9 6 9-6"/>
+                            </svg>
+
+                        </span>
+
+                    </div>
+
+                    <h3>
                         Email Marketing
-                    </a>
-                </li>
+                    </h3>
 
-            </ul>
+                    <p>
+                        Permission-based list building, branded
+                        email design, customer engagement, and
+                        long-term retention strategies.
+                    </p>
 
-        </nav>
+                    <span class="project-link">
+                        View Project &rarr;
+                    </span>
 
-    </div>
+                </a>
 
-</header>
+            </div>
+
+        </section>
 
 
+        <!-- ================================
+             TEAM SECTION
+        ================================= -->
 
-<!-- =================================
-     HERO
-================================= -->
+        <section id="team" class="team-section">
 
-<section class="hero">
+            <div class="section-heading">
 
-    <div class="hero-content">
+                <p class="label">
+                    Who We Are
+                </p>
 
-        <p class="label">
-            SEMESTER PROJECT
+                <h2>
+                    Meet the Team
+                </h2>
+
+                <p>
+                    Our team worked together throughout the semester
+                    to research, analyze, and develop a complete
+                    digital marketing strategy.
+                </p>
+
+            </div>
+
+
+            <div class="team-grid">
+
+
+                <!-- BAO -->
+
+                <article class="team-card">
+
+                    <div class="team-photo-container">
+
+                        <img src="bao.png"
+                             alt="Bao Nguyen"
+                             class="team-photo"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="team-info">
+
+                        <h3>
+                            Bao Nguyen
+                        </h3>
+
+                        <p class="team-role">
+                            Marketing &amp; Strategy
+                        </p>
+
+                        <p class="team-description">
+                            Contributed to marketing strategy,
+                            campaign development, analysis, and
+                            the final presentation of the group's work.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- COOPER -->
+
+                <article class="team-card">
+
+                    <div class="team-photo-container">
+
+                        <img src="cooper.jpeg"
+                             alt="Cooper Spurgeon"
+                             class="team-photo"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="team-info">
+
+                        <h3>
+                            Cooper Spurgeon
+                        </h3>
+
+                        <p class="team-role">
+                            Team Member
+                        </p>
+
+                        <p class="team-description">
+                            Contributed to research, analysis,
+                            campaign development, and recommendations
+                            throughout the semester.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- JAIME -->
+
+                <article class="team-card">
+
+                    <div class="team-photo-container">
+
+                        <img src="jaime.jpeg"
+                             alt="Jaime Grossoehme"
+                             class="team-photo"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="team-info">
+
+                        <h3>
+                            Jaime Grossoehme
+                        </h3>
+
+                        <p class="team-role">
+                            Team Member
+                        </p>
+
+                        <p class="team-description">
+                            Contributed to website evaluation,
+                            digital marketing research, and project
+                            recommendations.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- JAMES -->
+
+                <article class="team-card">
+
+                    <div class="team-photo-container">
+
+                        <img src="james.png"
+                             alt="James Phong"
+                             class="team-photo"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="team-info">
+
+                        <h3>
+                            James Phong
+                        </h3>
+
+                        <p class="team-role">
+                            Creative Design &amp; Web Development
+                        </p>
+
+                        <p class="team-description">
+                            Led the UI/UX analysis and display
+                            advertisement design. Contributed
+                            extensively to website development,
+                            campaign landing page refinement,
+                            and the final integration and visual
+                            presentation of the portfolio.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- BRAD -->
+
+                <article class="team-card">
+
+                    <div class="team-photo-container">
+
+                        <img src="brad.jpeg"
+                             alt="Brad Hagan"
+                             class="team-photo"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="team-info">
+
+                        <h3>
+                            Brad Hagan
+                        </h3>
+
+                        <p class="team-role">
+                            Team Member
+                        </p>
+
+                        <p class="team-description">
+                            Contributed to campaign strategy,
+                            project analysis, website recommendations,
+                            and group collaboration.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- SYDNEY -->
+
+                <article class="team-card">
+
+                    <div class="team-photo-container">
+
+                        <img src="sydney.jpeg"
+                             alt="Sydney Schulz"
+                             class="team-photo"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="team-info">
+
+                        <h3>
+                            Sydney Schulz
+                        </h3>
+
+                        <p class="team-role">
+                            Team Member
+                        </p>
+
+                        <p class="team-description">
+                            Contributed to digital campaign development,
+                            research, creative strategy, and final
+                            recommendations.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- ================================
+         FOOTER
+    ================================= -->
+
+    <footer>
+
+        <p class="footer-title">
+            SIDETRACK Skate Shop
         </p>
 
-        <h1>
-            Digital Marketing Strategy
-        </h1>
-
-        <p>
-            A semester-long project focused on website
-            performance, user experience, digital advertising,
-            landing page development, and email marketing.
+        <p class="footer-description">
+            Digital Marketing Semester Project |
+            Iowa State University
         </p>
 
-        <a href="#team" class="hero-button">
-            Meet Our Team
-        </a>
-
-    </div>
-
-</section>
-
-
-
-<!-- =================================
-     TEAM
-================================= -->
-
-<section
-    id="team"
-    class="team-section"
->
-
-    <div class="section-heading">
-
-        <p class="label">
-            WHO WE ARE
-        </p>
-
-        <h2>
-            Meet the Team
-        </h2>
-
-        <p>
-            Our team worked together throughout the semester
-            to research, analyze, and develop a complete
-            digital marketing strategy.
-        </p>
-
-    </div>
-
-
-
-    <div class="team-grid">
-
-
-        <!-- BAO -->
-
-        <article class="team-card">
-
-            <div class="team-photo-container">
-
-                <img
-                    src="bao.png"
-                    alt="Bao Nguyen"
-                    class="team-photo"
-                >
-
-            </div>
-
-            <div class="team-info">
-
-                <h3>
-                    Bao Nguyen
-                </h3>
-
-                <p class="team-role">
-                    Marketing & Strategy
-                </p>
-
-                <p class="team-description">
-                    Contributed to marketing strategy,
-                    campaign development, analysis, and
-                    the final presentation of the group's work.
-                </p>
-
-            </div>
-
-        </article>
-
-
-
-        <!-- COOPER -->
-
-        <article class="team-card">
-
-            <div class="team-photo-container">
-
-                <img
-                    src="cooper.jpeg"
-                    alt="Cooper Spurgeon"
-                    class="team-photo"
-                >
-
-            </div>
-
-            <div class="team-info">
-
-                <h3>
-                    Cooper Spurgeon
-                </h3>
-
-                <p class="team-role">
-                    Team Member
-                </p>
-
-                <p class="team-description">
-                    Contributed to research, analysis,
-                    campaign development, and recommendations
-                    throughout the semester.
-                </p>
-
-            </div>
-
-        </article>
-
-
-
-        <!-- JAIME -->
-
-        <article class="team-card">
-
-            <div class="team-photo-container">
-
-                <img
-                    src="jaime.jpeg"
-                    alt="Jaime Grossoehme"
-                    class="team-photo"
-                >
-
-            </div>
-
-            <div class="team-info">
-
-                <h3>
-                    Jaime Grossoehme
-                </h3>
-
-                <p class="team-role">
-                    Team Member
-                </p>
-
-                <p class="team-description">
-                    Contributed to website evaluation,
-                    digital marketing research, and project
-                    recommendations.
-                </p>
-
-            </div>
-
-        </article>
-
-
-
-        <!-- JAMES -->
-
-        <article class="team-card">
-
-            <div class="team-photo-container">
-
-                <img
-                    src="james.png"
-                    alt="James Phong"
-                    class="team-photo"
-                >
-
-            </div>
-
-            <div class="team-info">
-
-                <h3>
-                    James Phong
-                </h3>
-
-                <p class="team-role">
-                    Team Member
-                </p>
-
-                <p class="team-description">
-                    Contributed to project research,
-                    campaign planning, analysis, and marketing
-                    content.
-                </p>
-
-            </div>
-
-        </article>
-
-
-
-        <!-- BRAD -->
-
-        <article class="team-card">
-
-            <div class="team-photo-container">
-
-                <img
-                    src="brad.jpeg"
-                    alt="Brad Hagan"
-                    class="team-photo"
-                >
-
-            </div>
-
-            <div class="team-info">
-
-                <h3>
-                    Brad Hagan
-                </h3>
-
-                <p class="team-role">
-                    Team Member
-                </p>
-
-                <p class="team-description">
-                    Contributed to campaign strategy,
-                    project analysis, website recommendations,
-                    and group collaboration.
-                </p>
-
-            </div>
-
-        </article>
-
-
-
-        <!-- SYDNEY -->
-
-        <article class="team-card">
-
-            <div class="team-photo-container">
-
-                <img
-                    src="sydney.jpeg"
-                    alt="Sydney Schulz"
-                    class="team-photo"
-                >
-
-            </div>
-
-            <div class="team-info">
-
-                <h3>
-                    Sydney Schulz
-                </h3>
-
-                <p class="team-role">
-                    Team Member
-                </p>
-
-                <p class="team-description">
-                    Contributed to digital campaign development,
-                    research, creative strategy, and final
-                    recommendations.
-                </p>
-
-            </div>
-
-        </article>
-
-
-    </div>
-
-</section>
-
-
-
-<!-- =================================
-     EXECUTIVE SUMMARY
-================================= -->
-
-<section class="executive-section">
-
-    <div class="executive-container">
-
-        <div class="executive-title">
-
-            <p class="label">
-                PROJECT OVERVIEW
-            </p>
-
-            <h2>
-                Executive Summary
-            </h2>
+        <div class="footer-links">
+
+            <a href="https://sidetracketc.bigcartel.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Official Store
+            </a>
+
+            <a href="https://www.instagram.com/sidetrack.etc/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Instagram
+            </a>
+
+            <a href="#projects">
+                Explore the Project
+            </a>
+
+            <a href="#team">
+                Meet the Team
+            </a>
 
         </div>
 
-
-        <div class="executive-text">
-
-            <p>
-                Throughout the semester, our team developed a
-                digital marketing strategy focused on improving
-                the client's online presence and creating a
-                stronger connection with its target audience.
-                Our work included website analysis, user
-                experience, search engine optimization,
-                display advertising, landing page development,
-                and email marketing.
-            </p>
-
-            <p>
-                We began by reviewing the client's website.
-                Our team evaluated technical performance,
-                user interface and user experience, and search
-                engine optimization. This process helped us
-                identify areas where the website could become
-                easier to use, more visible in search results,
-                and more effective at guiding visitors toward
-                important actions.
-            </p>
-
-            <p>
-                We then focused on attracting new customers.
-                Our team developed display advertisements
-                using a defined target audience, campaign
-                message, and call to action. We also created
-                a landing page that provides a consistent
-                experience between the advertisement and
-                the website.
-            </p>
-
-            <p>
-                Finally, we developed an email marketing
-                campaign designed to continue communication
-                with customers and encourage future engagement.
-                Overall, our recommendations focus on creating
-                a more consistent digital experience and
-                stronger customer relationships.
-            </p>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-
-<!-- =================================
-     PROJECTS
-================================= -->
-
-<section class="projects">
-
-    <div class="section-heading">
-
-        <p class="label">
-            OUR WORK
+        <p class="copyright">
+            &copy; 2026 Digital Marketing Semester Project.
+            Created for educational purposes.
         </p>
 
-        <h2>
-            Explore the Project
-        </h2>
-
-        <p>
-            View each part of our semester-long
-            digital marketing project.
-        </p>
-
-    </div>
-
-
-
-    <div class="project-grid">
-
-
-        <a
-            href="technical-audit.html"
-            class="project-card"
-        >
-
-            <span class="project-number">
-                01
-            </span>
-
-            <h3>
-                Technical Audit
-            </h3>
-
-            <p>
-                Website performance and technical analysis.
-            </p>
-
-        </a>
-
-
-
-        <a
-            href="ux-audit.html"
-            class="project-card"
-        >
-
-            <span class="project-number">
-                02
-            </span>
-
-            <h3>
-                UI/UX Audit
-            </h3>
-
-            <p>
-                Navigation, usability, and visual experience.
-            </p>
-
-        </a>
-
-
-
-        <a
-            href="seo-audit.html"
-            class="project-card"
-        >
-
-            <span class="project-number">
-                03
-            </span>
-
-            <h3>
-                SEO Audit
-            </h3>
-
-            <p>
-                Search visibility and SEO recommendations.
-            </p>
-
-        </a>
-
-
-
-        <a
-            href="display-ads.html"
-            class="project-card"
-        >
-
-            <span class="project-number">
-                04
-            </span>
-
-            <h3>
-                Display Ads
-            </h3>
-
-            <p>
-                Advertising creative and campaign strategy.
-            </p>
-
-        </a>
-
-
-
-        <a
-            href="landing.html"
-            class="project-card"
-        >
-
-            <span class="project-number">
-                05
-            </span>
-
-            <h3>
-                Landing Page
-            </h3>
-
-            <p>
-                Campaign landing page and conversion strategy.
-            </p>
-
-        </a>
-
-
-
-        <a
-            href="email.html"
-            class="project-card"
-        >
-
-            <span class="project-number">
-                06
-            </span>
-
-            <h3>
-                Email Marketing
-            </h3>
-
-            <p>
-                Email messaging and customer engagement.
-            </p>
-
-        </a>
-
-
-    </div>
-
-</section>
-
-
-
-<footer>
-
-    <p>
-        Digital Marketing Semester Project © 2026
-    </p>
-
-</footer>
+    </footer>
 
 
 </body>
