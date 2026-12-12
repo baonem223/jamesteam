@@ -632,10 +632,11 @@ footer p {
 .category-image {
   width: 100%;
   height: 200px;
-  object-fit: contain;
+  object-fit: cover;
+  object-position: center;
   border-radius: 15px;
   margin-bottom: 20px;
-  background: #ffe32c;
+  background: #fff;
 }
 
 /* CATEGORY CARDS */
@@ -790,4 +791,27 @@ footer a:focus-visible, .about a:focus-visible {
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before, *::after { transition: none !important; }
+}
+
+
+/* RETURN TO PORTFOLIO BUTTON */
+.footer-links {
+    align-items: center;
+}
+
+.footer-links .portfolio-button {
+    display: inline-block;
+    background: #ffe32c;
+    color: #34113d;
+    border: 2px solid white;
+    border-radius: 30px;
+    padding: 12px 24px;
+    font-weight: 800;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.footer-links .portfolio-button:hover {
+    background: white;
+    color: #34113d;
+    transform: translateY(-2px);
 }
