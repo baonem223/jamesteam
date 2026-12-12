@@ -2,23 +2,41 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>SEO Audit | Digital Marketing Project</title>
 
     <link rel="stylesheet" href="style.css">
-
+<style>
+.audit-page { --audit-green:#657363; --audit-ink:#26352e; --audit-gold:#a66b16; }
+.audit-page .content-card h2 { margin-top:0; }
+.audit-page .audit-kpis,.audit-page .audit-evidence { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:18px; margin:22px 0; }
+.audit-page .audit-kpi,.audit-page .audit-evidence figure { background:#f4f3ee; border:1px solid #d5d9d2; border-radius:6px; padding:18px; margin:0; }
+.audit-kpi strong { display:block; font-size:2.4rem; color:var(--audit-ink); line-height:1.2; }
+.audit-page .audit-note { font-size:.9rem; color:#536057; }
+.audit-page .audit-chart { margin:20px 0; }
+.audit-page .audit-chart h3 { margin:18px 0 8px; font-size:1rem; }
+.audit-bar-row { display:grid; grid-template-columns:70px minmax(0,1fr) 42px; align-items:center; gap:10px; margin:7px 0; font-size:.9rem; }
+.audit-track { background:#e7e9e3; border-radius:4px; overflow:hidden; height:15px; }
+.audit-fill { display:block; height:100%; background:var(--audit-green); }
+.audit-fill.mobile { background:var(--audit-gold); }
+.audit-table-wrap { overflow-x:auto; }
+.audit-table { width:100%; border-collapse:collapse; font-size:.92rem; }
+.audit-table th,.audit-table td { padding:12px 10px; border-bottom:1px solid #d5d9d2; text-align:left; white-space:nowrap; }
+.audit-table th { background:#e8ece5; color:#26352e; }
+.audit-good { color:#28623c; font-weight:700; } .audit-warn { color:#925b13; font-weight:700; } .audit-bad { color:#a12b2b; font-weight:700; }
+.audit-page .audit-evidence img { margin:0 0 8px; border:1px solid #d5d9d2; }
+.audit-page details { margin-top:18px; } .audit-page summary { cursor:pointer; font-weight:700; color:#26352e; padding:10px 0; }
+.audit-page .audit-finding { border-left:3px solid #657363; padding-left:16px; margin:20px 0; }
+.audit-page .audit-finding h3 { margin-bottom:6px; }
+.audit-page .audit-finding p { margin-bottom:0; }
+.audit-page .audit-priority { font-size:.8rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; }
+@media(max-width:600px){.audit-page .content-card{padding:18px;} .audit-page h1{font-size:2rem;}}
+</style>
 </head>
 
-
 <body>
-
 
 <header class="site-header">
 
@@ -36,100 +54,71 @@
 
 
 
-<main class="page-container">
-
-    <p class="section-label">
-        WEBSITE AUDIT
-    </p>
-
-    <h1>
-        Search Engine Optimization Audit
-    </h1>
-
-    <p>
-        Our SEO audit focused on how effectively the website
-        communicates its content to both users and search
-        engines. We reviewed important elements that can
-        influence search visibility and website traffic.
-    </p>
-
-
-    <section class="content-card">
-
-        <h2>
-            Keyword Strategy
-        </h2>
-
-        <p>
-            Explain the keywords your team reviewed and how
-            well the website currently uses relevant search
-            terms.
-        </p>
-
-    </section>
-
-
-
-    <section class="content-card">
-
-        <h2>
-            Page Titles & Meta Descriptions
-        </h2>
-
-        <p>
-            Explain whether page titles and descriptions
-            clearly communicate what each page is about.
-        </p>
-
-    </section>
-
-
-
-    <section class="content-card">
-
-        <h2>
-            Website Content
-        </h2>
-
-        <p>
-            Discuss headings, written content, keyword usage,
-            internal links, and other content-related findings.
-        </p>
-
-    </section>
-
-
-
-    <section class="content-card">
-
-        <h2>
-            SEO Recommendations
-        </h2>
-
-        <ul class="report-list">
-
-            <li>Add your revised SEO recommendation.</li>
-
-            <li>Add another SEO recommendation.</li>
-
-            <li>Add your final recommendation.</li>
-
-        </ul>
-
-    </section>
-
-
-</main>
-
-
-
+<main class="page-container audit-page">
+<p class="section-label">WEBSITE AUDIT</p>
+<h1>Search Engine Optimization Audit</h1>
+<p>Evaluating SIDETRACK’s search visibility, keyword relevance and on-page optimization to identify opportunities for organic customer acquisition.</p>
+<section class="content-card"><h2>Audit Overview</h2><p>Our team reviewed the <a href="https://sidetracketc.bigcartel.com/">SIDETRACK online store</a> using the original October website audit, updated Google PageSpeed Insights tests and manual Google searches on December 12, 2026. The Lighthouse assessment covered the homepage, Random Sticker Pack, SIDETRACK Shop Tee and Contact pages on desktop and mobile.</p>
+<div class="audit-kpis"><div class="audit-kpi"><strong>98/100</strong>Average Lighthouse SEO score</div><div class="audit-kpi"><strong>2/2</strong>Branded queries in top three</div><div class="audit-kpi"><strong>0/3</strong>Non-branded queries on first page</div></div>
+<p>SIDETRACK meets many basic technical SEO requirements, but its limited visibility for the tested non-branded terms suggests an opportunity to reach customers unfamiliar with the brand.</p></section>
+<section class="content-card"><h2>Technical SEO Results</h2><p>Desktop and mobile Lighthouse SEO scores were identical for each tested page.</p><div class="audit-chart">
+<h3>Homepage</h3><div class="audit-bar-row"><span>Both devices</span><div class="audit-track" aria-hidden="true"><span class="audit-fill" style="width:92%"></span></div><strong>92</strong></div>
+<h3>Random Sticker Pack</h3><div class="audit-bar-row"><span>Both devices</span><div class="audit-track" aria-hidden="true"><span class="audit-fill" style="width:100%"></span></div><strong>100</strong></div>
+<h3>SIDETRACK Shop Tee</h3><div class="audit-bar-row"><span>Both devices</span><div class="audit-track" aria-hidden="true"><span class="audit-fill" style="width:100%"></span></div><strong>100</strong></div>
+<h3>Contact</h3><div class="audit-bar-row"><span>Both devices</span><div class="audit-track" aria-hidden="true"><span class="audit-fill" style="width:100%"></span></div><strong>100</strong></div>
+</div><p class="audit-note">Lighthouse SEO scores assess selected technical checks, not keyword rankings, traffic or search demand.</p></section>
+<section class="content-card"><h2>On-Page SEO Findings</h2><p>The October audit identified four opportunities to clarify the business and its offerings.</p>
+<div class="audit-finding"><h3>Homepage title tag</h3><div class="audit-kpis"><div class="audit-kpi"><span class="audit-priority">Original finding</span><p>SIDETRACK</p></div><div class="audit-kpi"><span class="audit-priority">Recommended revision</span><p>SIDETRACK | Skateboard Clothing &amp; Stickers</p></div></div><p>A descriptive title communicates the brand and its online product categories.</p></div>
+<div class="audit-finding"><h3>Primary heading (H1)</h3><div class="audit-kpis"><div class="audit-kpi"><span class="audit-priority">Original finding</span><p>Featured</p></div><div class="audit-kpi"><span class="audit-priority">Recommended revision</span><p>SIDETRACK Skate Shop</p></div></div><p>Use a descriptive primary heading and retain Featured as a secondary product-section heading.</p></div>
+<div class="audit-finding"><h3>Hero image alt text</h3><div class="audit-kpis"><div class="audit-kpi"><span class="audit-priority">Original finding</span><p>home hero image</p></div><div class="audit-kpi"><span class="audit-priority">Recommended revision</span><p>SIDETRACK skateboard deck</p></div></div><p>Describe the actual image to improve accessibility and image context.</p></div>
+<div class="audit-finding"><h3>Homepage written content</h3><div class="audit-kpis"><div class="audit-kpi"><span class="audit-priority">Original finding</span><p>Limited descriptive text</p></div><div class="audit-kpi"><span class="audit-priority">Recommended revision</span><p>Explore SIDETRACK’s skate-inspired apparel and sticker packs.</p></div></div><p>Introduce the brand and available products before visitors browse the catalog.</p></div>
+</section><section class="content-card"><h2>Search Visibility</h2><p>Manual Google searches compared branded queries with product-related queries that do not include the brand name.</p><div class="audit-table-wrap" tabindex="0" role="region" aria-label="Search visibility results"><table class="audit-table"><thead><tr><th scope="col">Search term</th><th scope="col">Type</th><th scope="col">Observed visibility</th></tr></thead><tbody>
+<tr><th scope="row">SIDETRACK skate shop</th><td>Branded</td><td class="audit-good">Top 3</td></tr>
+<tr><th scope="row">SIDETRACK shop tee</th><td>Branded</td><td class="audit-good">Top 3</td></tr>
+<tr><th scope="row">skateboard sticker pack</th><td>Non-branded</td><td class="audit-bad">Not on first page</td></tr>
+<tr><th scope="row">skateboard clothing</th><td>Non-branded</td><td class="audit-bad">Not on first page</td></tr>
+<tr><th scope="row">skate shop t-shirt</th><td>Non-branded</td><td class="audit-bad">Not on first page</td></tr>
+</tbody></table></div><p>Both branded searches returned SIDETRACK within the top three results, while none of the three non-branded searches returned SIDETRACK on the first page. This indicates stronger discoverability among people searching for the brand than among people searching for its product categories.</p><p class="audit-note">Source: team-reported manual Google search observations, December 12, 2026. Rankings vary by location, device and time; this small sample does not establish overall search market share.</p></section>
+<section class="content-card"><h2>Keyword Strategy</h2><p>Target relevant terms naturally in titles, headings and descriptions. Prioritize products actually available online rather than unrelated or overly broad terms.</p><div class="audit-table-wrap" tabindex="0" role="region" aria-label="Keyword strategy"><table class="audit-table"><thead><tr><th scope="col">Proposed keyword</th><th scope="col">Search intent</th><th scope="col">Target page</th></tr></thead><tbody>
+<tr><th scope="row">SIDETRACK skate shop</th><td>Navigational</td><td>Homepage</td></tr>
+<tr><th scope="row">skateboard sticker pack</th><td>Transactional</td><td>Random Sticker Pack</td></tr>
+<tr><th scope="row">skateboard stickers</th><td>Commercial</td><td>Random Sticker Pack</td></tr>
+<tr><th scope="row">skate shop t-shirt</th><td>Transactional</td><td>SIDETRACK Shop Tee</td></tr>
+<tr><th scope="row">skateboard clothing</th><td>Commercial</td><td>Homepage / Shop Tee</td></tr>
+<tr><th scope="row">SIDETRACK shop tee</th><td>Navigational</td><td>SIDETRACK Shop Tee</td></tr>
+<tr><th scope="row">SIDETRACK contact</th><td>Navigational</td><td>Contact</td></tr>
+</tbody></table></div><p class="audit-note">Keywords are proposed based on product relevance and inferred search intent. Search volume and keyword difficulty were not measured.</p></section>
+<section class="content-card"><h2>Competitor Context &amp; Search Listing</h2><p>Established retailers such as <a href="https://shop.ccs.com/">CCS</a> and <a href="https://www.skatewarehouse.com/">Skate Warehouse</a> provide useful examples of descriptive skate retail positioning. SIDETRACK should differentiate its listing by emphasizing its own apparel and stickers rather than competing for every skateboarding product category.</p><div class="audit-kpis"><div class="audit-kpi"><span class="audit-priority">Original homepage title</span><h3>SIDETRACK</h3><p>Brand name only.</p></div><div class="audit-kpi"><span class="audit-priority">Proposed search listing</span><p class="audit-note">sidetracketc.bigcartel.com</p><h3 style="color:#244d91">SIDETRACK | Skateboard Clothing &amp; Stickers</h3><p>Explore SIDETRACK’s skate-inspired apparel and sticker packs. Shop graphic tees and accessories that celebrate skateboard culture.</p></div></div><p class="audit-note">Illustrative proposed title and meta description, not a live Google listing. Google may display different text.</p></section>
+<section class="content-card"><h2>Supporting Evidence</h2><p>Expand each page to review the December Lighthouse screenshots, including the SEO scores. Select an image to view it at full size.</p>
+<details><summary>Homepage</summary><div class="audit-evidence">
+<figure><a href="images/audit/home-desktop.webp"><img src="images/audit/home-desktop.webp" alt="Homepage desktop Lighthouse results showing SEO score 92" loading="lazy"></a><figcaption>Desktop results</figcaption></figure>
+<figure><a href="images/audit/home-mobile.webp"><img src="images/audit/home-mobile.webp" alt="Homepage mobile Lighthouse results showing SEO score 92" loading="lazy"></a><figcaption>Mobile results</figcaption></figure>
+</div></details>
+<details><summary>Random Sticker Pack</summary><div class="audit-evidence">
+<figure><a href="images/audit/stickers-desktop.webp"><img src="images/audit/stickers-desktop.webp" alt="Random Sticker Pack desktop Lighthouse results showing SEO score 100" loading="lazy"></a><figcaption>Desktop results</figcaption></figure>
+<figure><a href="images/audit/stickers-mobile.webp"><img src="images/audit/stickers-mobile.webp" alt="Random Sticker Pack mobile Lighthouse results showing SEO score 100" loading="lazy"></a><figcaption>Mobile results</figcaption></figure>
+</div></details>
+<details><summary>SIDETRACK Shop Tee</summary><div class="audit-evidence">
+<figure><a href="images/audit/clothing-desktop.webp"><img src="images/audit/clothing-desktop.webp" alt="SIDETRACK Shop Tee desktop Lighthouse results showing SEO score 100" loading="lazy"></a><figcaption>Desktop results</figcaption></figure>
+<figure><a href="images/audit/clothing-mobile.webp"><img src="images/audit/clothing-mobile.webp" alt="SIDETRACK Shop Tee mobile Lighthouse results showing SEO score 100" loading="lazy"></a><figcaption>Mobile results</figcaption></figure>
+</div></details>
+<details><summary>Contact</summary><div class="audit-evidence">
+<figure><a href="images/audit/contact-desktop.webp"><img src="images/audit/contact-desktop.webp" alt="Contact desktop Lighthouse results showing SEO score 100" loading="lazy"></a><figcaption>Desktop results</figcaption></figure>
+<figure><a href="images/audit/contact-mobile.webp"><img src="images/audit/contact-mobile.webp" alt="Contact mobile Lighthouse results showing SEO score 100" loading="lazy"></a><figcaption>Mobile results</figcaption></figure>
+</div></details>
+<p class="audit-note">Manual search results are recorded in the table above; search-result screenshots were not supplied.</p></section><section class="content-card"><h2>Prioritized Recommendations</h2>
+<div class="audit-finding"><span class="audit-priority">High priority</span><h3>Rewrite homepage title and heading</h3><p>Include the brand and relevant product categories in the title and primary heading. Retain Featured as a secondary heading.</p></div>
+<div class="audit-finding"><span class="audit-priority">High priority</span><h3>Expand descriptive content</h3><p>Add a concise homepage introduction and informative product descriptions using relevant keywords naturally.</p></div>
+<div class="audit-finding"><span class="audit-priority">High priority</span><h3>Align keywords with customer intent</h3><p>Use specific sticker and apparel terms on the corresponding product pages; avoid promoting unavailable products.</p></div>
+<div class="audit-finding"><span class="audit-priority">Medium priority</span><h3>Optimize meta descriptions</h3><p>Write distinct, accurate summaries for the four audited pages to encourage relevant search clicks.</p></div>
+<div class="audit-finding"><span class="audit-priority">Medium priority</span><h3>Improve image alt text</h3><p>Replace generic descriptions with accurate descriptions of the images.</p></div>
+<div class="audit-finding"><span class="audit-priority">Ongoing priority</span><h3>Monitor organic search performance</h3><p>Use Google Search Console to monitor impressions, clicks and average positions for branded and non-branded queries; adjust content based on measured results.</p></div>
+</section><section class="content-card"><h2>Conclusion</h2><p>SIDETRACK demonstrates strong basic technical SEO performance, with an average Lighthouse SEO score of 98 on both desktop and mobile. However, the manual search assessment revealed limited visibility for the tested non-branded terms. Descriptive titles, relevant headings and informative product content could improve brand clarity and create more opportunities for organic customer acquisition.</p><p class="audit-note">Sources: original SIDETRACK website audit, October 2026; <a href="https://pagespeed.web.dev/">Google PageSpeed Insights</a> and team-reported Google search observations, December 12, 2026.</p></section></main>
 <footer class="site-footer">
 
     <div class="footer-container">
 
-        <p>
-            Digital Marketing Semester Project
-        </p>
+        <p>Digital Marketing Semester Project</p>
 
         <p>
             © <span id="current-year"></span>
@@ -143,5 +132,4 @@
 <script src="js/navigation.js"></script>
 
 </body>
-
 </html>
